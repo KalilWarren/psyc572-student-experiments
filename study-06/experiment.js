@@ -332,7 +332,7 @@ async function experimentInit() {
   textbox_10 = new visual.TextBox({
     win: psychoJS.window,
     name: 'textbox_10',
-    text: 'I am happy to answer any questions you have about the study. You may contact me at (Lehnhara@email.sc.edu) or my faculty advisor, Professor Warren at (KWarren@email.sc.edu).\n\nThank you for your consideration, press space to continue.',
+    text: 'I am happy to answer any questions you have about the study. You may contact me at (Lehnhara@email.sc.edu) or my faculty advisor, Professor Warren at (knwarren@email.sc.edu).\n\nThank you for your consideration, press space to continue.',
     placeholder: 'Type here...',
     font: 'Arial',
     pos: [0, 0], 

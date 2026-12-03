@@ -160,6 +160,8 @@ The originals are kept untouched outside this repo. These copies differ as follo
 - Text boxes enlarged to 1.2 x 0.9 with a letter height of 0.04, and single line breaks
   kept (see "Things `build.py` cannot catch"). The four practice answers have an invisible
   character before the number so the browser does not turn them into a list.
+- The consent screen gave a wrong email address for the instructor (`KWarren@...`). It is
+  now `knwarren@email.sc.edu`.
 - The student's DataPipe Code component is disabled.
 
 **study-07** (Stroop with background colour)
