@@ -147,7 +147,8 @@ def build(folder):
                           "\\1\nflowScheduler.add(dataPipe.saveStep);  // added by build.py",
                           "save after the last loop", last=True)
         saved_note = "   uploads after the last loop"
-    js = replace_once(js, r"(\n  psychoJS\.window\.close\(\);\n  psychoJS\.quit\()",
+    # (The indentation of quitPsychoJS varies: a timed routine inside a loop shifts it.)
+    js = replace_once(js, r"(\n[ ]*psychoJS\.window\.close\(\);\n[ ]*psychoJS\.quit\()",
                       "\n  await dataPipe.saveOnQuit(isCompleted);  // added by build.py\\1",
                       "save on quit")
     (folder / "experiment.js").write_text(js, encoding="utf-8")

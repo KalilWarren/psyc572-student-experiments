@@ -133,6 +133,12 @@ The originals are kept untouched outside this repo. These copies differ as follo
   black. It is now `[r, g, b]`, the same light blue as on the desktop.
 - The training instructions said each string appears for 5 seconds. The 0.5 s duration is
   intended (confirmed by the instructor), so the text now says "half a second".
+- The welcome screen promises 5 seconds per string, but the test trials had no time limit.
+  The string and its keyboard now stop after 5 s (as in the student's own unused
+  `AGL_Trials_2` routine); a trial with no response has empty `AGLtrialsResp.keys` and is
+  scored incorrect. Instructor's decision.
+- The survey intro said "all 30 trials" and "2" survey questions, and the invitation said a
+  "two-question survey". There are 60 trials and three questions; the texts now say so.
 - Text boxes resized as in study-03. The student's DataPipe Code component is disabled.
 
 **study-05** (emotional word categorisation)
