@@ -206,7 +206,7 @@ async function experimentInit() {
   textbox = new visual.TextBox({
     win: psychoJS.window,
     name: 'textbox',
-    text: 'Welcome to my experiment!  \nThis is a study on certain words and induced confidence.  \nBefore we begin, do you speak or study italian?  \nIf so, you are excluded from the data.  \nPress N if you are not an Italian speaker.  \nPress Y if you are.',
+    text: 'Welcome to my experiment!  \nThis is a study on certain words and induced confidence.  \nBefore we begin, do you speak or study Italian?  \nIf so, you are excluded from the data.  \nPress N if you are not an Italian speaker.  \nPress Y if you are.',
     placeholder: 'Type here...',
     font: 'Arial',
     pos: [0, 0], 
@@ -237,7 +237,7 @@ async function experimentInit() {
   textbox_6 = new visual.TextBox({
     win: psychoJS.window,
     name: 'textbox_6',
-    text: 'My name is Andrew Lehnhardt. I am a Student at the  \nUniversity of South Carolina. I am conducting a research study as part of the requirements of my degree in Psychology, and I would like to invite you to participate.\n\nPress Space to read further',
+    text: 'My name is Andrew Lehnhardt. I am a student at the  \nUniversity of South Carolina. I am conducting a research study as part of the requirements of my degree in Psychology, and I would like to invite you to participate.\n\nPress Space to read further',
     placeholder: 'Type here...',
     font: 'Arial',
     pos: [0, 0], 
@@ -270,7 +270,7 @@ async function experimentInit() {
   textbox_8 = new visual.TextBox({
     win: psychoJS.window,
     name: 'textbox_8',
-    text: 'I am studying confidence with regards to understanding foriegn languages. If you decide to participate, you will be asked to rate your own confidence, as well as guess what something might say in Italian. \n\nPress space to read further from here on out.',
+    text: 'I am studying confidence with regards to understanding foreign languages. If you decide to participate, you will be asked to rate your own confidence, as well as guess what something might say in Italian. \n\nPress space to read further from here on out.',
     placeholder: 'Type here...',
     font: 'Arial',
     pos: [0, 0], 
@@ -361,7 +361,7 @@ async function experimentInit() {
   textbox_2 = new visual.TextBox({
     win: psychoJS.window,
     name: 'textbox_2',
-    text: 'This experiment will show you a phrase in Italian  \nYou will first be prompted to input how confident you are that you understand the phrase.  \nYou will then select an answer.  \nLets practice! Press space to begin',
+    text: "This experiment will show you a phrase in Italian.  \nYou will first be prompted to input how confident you are that you understand the phrase.  \nYou will then select an answer.  \nLet's practice! Press space to begin",
     placeholder: 'Type here...',
     font: 'Arial',
     pos: [0, 0], 
@@ -392,7 +392,7 @@ async function experimentInit() {
   textbox_4 = new visual.TextBox({
     win: psychoJS.window,
     name: 'textbox_4',
-    text: 'La partita è stata un classico.\n\nHow well do you think you understand this phrase?  \nPlease Input your confidence using the number keys.  \nWith 5 being the most, and 1 being the least.',
+    text: 'La partita è stata un classico.\n\nHow well do you think you understand this phrase?  \nPlease input your confidence using the number keys.  \nWith 5 being the most, and 1 being the least.',
     placeholder: 'Type here...',
     font: 'Arial',
     pos: [0, 0], 
@@ -423,7 +423,7 @@ async function experimentInit() {
   textbox_3 = new visual.TextBox({
     win: psychoJS.window,
     name: 'textbox_3',
-    text: 'La partita è stata un classico.\n\nPlease Input your answer using the number keys\n\n\u200b1. The people was close  \n\u200b2. The game was a classic.  \n\u200b3. The party had a clash  \n\u200b4. Power ran to the computer',
+    text: 'La partita è stata un classico.\n\nPlease input your answer using the number keys\n\n\u200b1. The people was close  \n\u200b2. The game was a classic.  \n\u200b3. The party had a clash  \n\u200b4. Power ran to the computer',
     placeholder: 'Type here...',
     font: 'Arial',
     pos: [0, 0], 
@@ -454,7 +454,7 @@ async function experimentInit() {
   startmessage = new visual.TextBox({
     win: psychoJS.window,
     name: 'startmessage',
-    text: 'Great! Now the actual experiment can begin\n\n\nWhen its just the sentence, input you confidence from 1 to 5\n\n\nThen use 1 to 4 to select the answer you believe it is.\n\n\nTop left is 1, Top right is 2, Bottom left is 3, Bottom right is 4\n\n\nPress Space to start.',
+    text: "Great! Now the actual experiment can begin.\n\n\nWhen it's just the sentence, input your confidence from 1 to 5\n\n\nThen use 1 to 4 to select the answer you believe it is.\n\n\nTop left is 1, Top right is 2, Bottom left is 3, Bottom right is 4\n\n\nPress Space to start.",
     placeholder: 'Type here...',
     font: 'Arial',
     pos: [0, 0], 
