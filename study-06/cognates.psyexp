@@ -1,0 +1,1303 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PsychoPy2experiment encoding="utf-8" version="2026.2.2">
+  <Settings>
+    <Param val="use prefs" valType="str" updates="None" name="Audio lib" />
+    <Param val="" valType="str" updates="None" name="Completed URL" />
+    <Param val="auto" valType="str" updates="None" name="Data file delimiter" />
+    <Param val="'data/' + expInfo['participant'] + '_' + expName + '_' + expInfo['date']" valType="code" updates="None" name="Data filename" />
+    <Param val="True" valType="bool" updates="None" name="Enable Escape" />
+    <Param val="Thank you for your patience." valType="str" updates="None" name="End Message" />
+    <Param val="{'participant':'f&quot;{randint(0, 999999):06.0f}&quot;', 'session':'001'}" valType="code" updates="None" name="Experiment info" />
+    <Param val="True" valType="bool" updates="None" name="Force stereo" />
+    <Param val="True" valType="bool" updates="None" name="Full-screen window" />
+    <Param val="" valType="str" updates="None" name="HTML path" />
+    <Param val="" valType="str" updates="None" name="Incomplete URL" />
+    <Param val="testMonitor" valType="str" updates="None" name="Monitor" />
+    <Param val="[]" valType="list" updates="None" name="Resources" />
+    <Param val="False" valType="bool" updates="None" name="Save csv file" />
+    <Param val="False" valType="bool" updates="None" name="Save excel file" />
+    <Param val="False" valType="bool" updates="None" name="Save hdf5 file" />
+    <Param val="True" valType="bool" updates="None" name="Save log file" />
+    <Param val="True" valType="bool" updates="None" name="Save psydat file" />
+    <Param val="True" valType="bool" updates="None" name="Save wide csv file" />
+    <Param val="1" valType="num" updates="None" name="Screen" />
+    <Param val="True" valType="bool" updates="None" name="Show info dlg" />
+    <Param val="False" valType="bool" updates="None" name="Show mouse" />
+    <Param val="height" valType="str" updates="None" name="Units" />
+    <Param val="" valType="str" updates="None" name="Use version" />
+    <Param val="(1024, 768)" valType="list" updates="None" name="Window size (pixels)" />
+    <Param val="none" valType="str" updates="None" name="backgroundFit" />
+    <Param val="" valType="str" updates="None" name="backgroundImg" />
+    <Param val="avg" valType="str" updates="None" name="blendMode" />
+    <Param val="float" valType="str" updates="None" name="clockFormat" />
+    <Param val="{'thisRow.t': 'priority.CRITICAL', 'expName': 'priority.LOW'}" valType="dict" updates="None" name="colPriority" />
+    <Param val="$[0,0,0]" valType="color" updates="None" name="color" />
+    <Param val="rgb" valType="str" updates="None" name="colorSpace" />
+    <Param val="warning" valType="code" updates="None" name="consoleLoggingLevel" />
+    <Param val="cognates" valType="str" updates="None" name="expName" />
+    <Param val="" valType="str" updates="None" name="expVersion" />
+    <Param val="on Sync" valType="str" updates="None" name="exportHTML" />
+    <Param val="None" valType="str" updates="None" name="eyetracker" />
+    <Param val="" valType="code" updates="None" name="frameRate" />
+    <Param val="Attempting to measure frame rate of screen, please wait..." valType="str" updates="None" name="frameRateMsg" />
+    <Param val="PsychToolbox" valType="str" updates="None" name="keyboardBackend" />
+    <Param val="info" valType="code" updates="None" name="logging level" />
+    <Param val="True" valType="bool" updates="None" name="measureFrameRate" />
+    <Param val="MIDDLE_BUTTON" valType="list" updates="None" name="mgBlink" />
+    <Param val="CONTINUOUS" valType="str" updates="None" name="mgMove" />
+    <Param val="0.5" valType="num" updates="None" name="mgSaccade" />
+    <Param val="1" valType="code" updates="None" name="runMode" />
+    <Param val="False" valType="bool" updates="None" name="rush" />
+    <Param val="time" valType="str" updates="None" name="sortColumns" />
+    <Param val="pyglet" valType="str" updates="None" name="winBackend" />
+  </Settings>
+  <Routines>
+    <Routine name="welcome">
+      <RoutineSettingsComponent name="welcome" plugin="None">
+        <Param val="none" valType="str" updates="None" name="backgroundFit" />
+        <Param val="" valType="str" updates="None" name="backgroundImg" />
+        <Param val="$[0,0,0]" valType="color" updates="None" name="color" />
+        <Param val="rgb" valType="str" updates="None" name="colorSpace" />
+        <Param val="" valType="str" updates="constant" name="desc" />
+        <Param val="False" valType="bool" updates="None" name="disabled" />
+        <Param val="" valType="code" updates="None" name="durationEstim" />
+        <Param val="False" valType="code" updates="None" name="forceNonSlip" />
+        <Param val="welcome" valType="code" updates="None" name="name" />
+        <Param val="True" valType="bool" updates="None" name="saveStartStop" />
+        <Param val="" valType="code" updates="constant" name="skipIf" />
+        <Param val="duration (s)" valType="str" updates="None" name="stopType" />
+        <Param val="" valType="code" updates="constant" name="stopVal" />
+        <Param val="False" valType="bool" updates="None" name="useWindowParams" />
+      </RoutineSettingsComponent>
+      <TextboxComponent name="textbox" plugin="None">
+        <Param val="center" valType="str" updates="constant" name="alignment" />
+        <Param val="center" valType="str" updates="constant" name="anchor" />
+        <Param val="True" valType="bool" updates="constant" name="autoLog" />
+        <Param val="False" valType="bool" updates="constant" name="bold" />
+        <Param val="None" valType="color" updates="constant" name="borderColor" />
+        <Param val="2" valType="num" updates="constant" name="borderWidth" />
+        <Param val="white" valType="color" updates="constant" name="color" />
+        <Param val="rgb" valType="str" updates="constant" name="colorSpace" />
+        <Param val="1" valType="num" updates="constant" name="contrast" />
+        <Param val="False" valType="bool" updates="None" name="disabled" />
+        <Param val="False" valType="code" updates="constant" name="draggable" />
+        <Param val="" valType="code" updates="None" name="durationEstim" />
+        <Param val="False" valType="bool" updates="constant" name="editable" />
+        <Param val="None" valType="color" updates="constant" name="fillColor" />
+        <Param val="False" valType="bool" updates="constant" name="flipHoriz" />
+        <Param val="False" valType="bool" updates="constant" name="flipVert" />
+        <Param val="Arial" valType="str" updates="constant" name="font" />
+        <Param val="md" valType="str" updates="None" name="formattingSyntax" />
+        <Param val="False" valType="bool" updates="constant" name="italic" />
+        <Param val="LTR" valType="str" updates="None" name="languageStyle" />
+        <Param val="0.04" valType="num" updates="constant" name="letterHeight" />
+        <Param val="1.0" valType="num" updates="constant" name="lineSpacing" />
+        <Param val="textbox" valType="code" updates="None" name="name" />
+        <Param val="" valType="num" updates="constant" name="opacity" />
+        <Param val="0" valType="num" updates="constant" name="ori" />
+        <Param val="visible" valType="str" updates="constant" name="overflow" />
+        <Param val="0" valType="num" updates="constant" name="padding" />
+        <Param val="Type here..." valType="str" updates="constant" name="placeholder" />
+        <Param val="(0, 0)" valType="list" updates="constant" name="pos" />
+        <Param val="True" valType="bool" updates="None" name="saveStartStop" />
+        <Param val="(1.2, 0.9)" valType="list" updates="constant" name="size" />
+        <Param val="" valType="list" updates="constant" name="speechPoint" />
+        <Param val="" valType="code" updates="None" name="startEstim" />
+        <Param val="time (s)" valType="str" updates="None" name="startType" />
+        <Param val="0.0" valType="code" updates="None" name="startVal" />
+        <Param val="duration (s)" valType="str" updates="None" name="stopType" />
+        <Param val="" valType="code" updates="constant" name="stopVal" />
+        <Param val="True" valType="bool" updates="None" name="syncScreenRefresh" />
+        <Param val="Welcome to my experiment!  &amp;#10;This is a study on certain words and induced confidence.  &amp;#10;Before we begin, do you speak or study italian?  &amp;#10;If so, you are excluded from the data.  &amp;#10;Press N if you are not an Italian speaker.  &amp;#10;Press Y if you are." valType="str" updates="constant" name="text" />
+        <Param val="from exp settings" valType="str" updates="None" name="units" />
+        <Param val="" valType="code" updates="None" name="validator" />
+      </TextboxComponent>
+      <KeyboardComponent name="key_resp" plugin="None">
+        <Param val="'y','n'" valType="list" updates="constant" name="allowedKeys" />
+        <Param val="n" valType="str" updates="constant" name="correctAns" />
+        <Param val="False" valType="bool" updates="None" name="disabled" />
+        <Param val="True" valType="bool" updates="constant" name="discard previous" />
+        <Param val="" valType="code" updates="None" name="durationEstim" />
+        <Param val="True" valType="bool" updates="constant" name="forceEndRoutine" />
+        <Param val="key_resp" valType="code" updates="None" name="name" />
+        <Param val="press" valType="str" updates="constant" name="registerOn" />
+        <Param val="False" valType="bool" updates="None" name="saveStartStop" />
+        <Param val="" valType="code" updates="None" name="startEstim" />
+        <Param val="time (s)" valType="str" updates="None" name="startType" />
+        <Param val="0.0" valType="code" updates="None" name="startVal" />
+        <Param val="duration (s)" valType="str" updates="None" name="stopType" />
+        <Param val="" valType="code" updates="constant" name="stopVal" />
+        <Param val="last key" valType="str" updates="constant" name="store" />
+        <Param val="True" valType="bool" updates="constant" name="storeCorrect" />
+        <Param val="True" valType="bool" updates="constant" name="syncScreenRefresh" />
+      </KeyboardComponent>
+    </Routine>
+    <Routine name="prac_mes">
+      <RoutineSettingsComponent name="prac_mes" plugin="None">
+        <Param val="none" valType="str" updates="None" name="backgroundFit" />
+        <Param val="" valType="str" updates="None" name="backgroundImg" />
+        <Param val="$[0,0,0]" valType="color" updates="None" name="color" />
+        <Param val="rgb" valType="str" updates="None" name="colorSpace" />
+        <Param val="" valType="str" updates="constant" name="desc" />
+        <Param val="False" valType="bool" updates="None" name="disabled" />
+        <Param val="" valType="code" updates="None" name="durationEstim" />
+        <Param val="False" valType="code" updates="None" name="forceNonSlip" />
+        <Param val="prac_mes" valType="code" updates="None" name="name" />
+        <Param val="True" valType="bool" updates="None" name="saveStartStop" />
+        <Param val="" valType="code" updates="constant" name="skipIf" />
+        <Param val="duration (s)" valType="str" updates="None" name="stopType" />
+        <Param val="" valType="code" updates="constant" name="stopVal" />
+        <Param val="False" valType="bool" updates="None" name="useWindowParams" />
+      </RoutineSettingsComponent>
+      <TextboxComponent name="textbox_2" plugin="None">
+        <Param val="center" valType="str" updates="constant" name="alignment" />
+        <Param val="center" valType="str" updates="constant" name="anchor" />
+        <Param val="True" valType="bool" updates="constant" name="autoLog" />
+        <Param val="False" valType="bool" updates="constant" name="bold" />
+        <Param val="None" valType="color" updates="constant" name="borderColor" />
+        <Param val="2" valType="num" updates="constant" name="borderWidth" />
+        <Param val="white" valType="color" updates="constant" name="color" />
+        <Param val="rgb" valType="str" updates="constant" name="colorSpace" />
+        <Param val="1" valType="num" updates="constant" name="contrast" />
+        <Param val="False" valType="bool" updates="None" name="disabled" />
+        <Param val="False" valType="code" updates="constant" name="draggable" />
+        <Param val="" valType="code" updates="None" name="durationEstim" />
+        <Param val="False" valType="bool" updates="constant" name="editable" />
+        <Param val="None" valType="color" updates="constant" name="fillColor" />
+        <Param val="False" valType="bool" updates="constant" name="flipHoriz" />
+        <Param val="False" valType="bool" updates="constant" name="flipVert" />
+        <Param val="Arial" valType="str" updates="constant" name="font" />
+        <Param val="md" valType="str" updates="None" name="formattingSyntax" />
+        <Param val="False" valType="bool" updates="constant" name="italic" />
+        <Param val="LTR" valType="str" updates="None" name="languageStyle" />
+        <Param val="0.04" valType="num" updates="constant" name="letterHeight" />
+        <Param val="1.0" valType="num" updates="constant" name="lineSpacing" />
+        <Param val="textbox_2" valType="code" updates="None" name="name" />
+        <Param val="" valType="num" updates="constant" name="opacity" />
+        <Param val="0" valType="num" updates="constant" name="ori" />
+        <Param val="visible" valType="str" updates="constant" name="overflow" />
+        <Param val="0" valType="num" updates="constant" name="padding" />
+        <Param val="Type here..." valType="str" updates="constant" name="placeholder" />
+        <Param val="(0, 0)" valType="list" updates="constant" name="pos" />
+        <Param val="True" valType="bool" updates="None" name="saveStartStop" />
+        <Param val="(1.2, 0.9)" valType="list" updates="constant" name="size" />
+        <Param val="" valType="list" updates="constant" name="speechPoint" />
+        <Param val="" valType="code" updates="None" name="startEstim" />
+        <Param val="time (s)" valType="str" updates="None" name="startType" />
+        <Param val="0.0" valType="code" updates="None" name="startVal" />
+        <Param val="duration (s)" valType="str" updates="None" name="stopType" />
+        <Param val="" valType="code" updates="constant" name="stopVal" />
+        <Param val="True" valType="bool" updates="None" name="syncScreenRefresh" />
+        <Param val="This experiment will show you a phrase in Italian  &amp;#10;You will first be prompted to input how confident you are that you understand the phrase.  &amp;#10;You will then select an answer.  &amp;#10;Lets practice! Press space to begin" valType="str" updates="constant" name="text" />
+        <Param val="from exp settings" valType="str" updates="None" name="units" />
+        <Param val="" valType="code" updates="None" name="validator" />
+      </TextboxComponent>
+      <KeyboardComponent name="key_resp_2" plugin="None">
+        <Param val="'space'" valType="list" updates="constant" name="allowedKeys" />
+        <Param val="" valType="str" updates="constant" name="correctAns" />
+        <Param val="False" valType="bool" updates="None" name="disabled" />
+        <Param val="True" valType="bool" updates="constant" name="discard previous" />
+        <Param val="" valType="code" updates="None" name="durationEstim" />
+        <Param val="True" valType="bool" updates="constant" name="forceEndRoutine" />
+        <Param val="key_resp_2" valType="code" updates="None" name="name" />
+        <Param val="press" valType="str" updates="constant" name="registerOn" />
+        <Param val="False" valType="bool" updates="None" name="saveStartStop" />
+        <Param val="" valType="code" updates="None" name="startEstim" />
+        <Param val="time (s)" valType="str" updates="None" name="startType" />
+        <Param val="0.0" valType="code" updates="None" name="startVal" />
+        <Param val="duration (s)" valType="str" updates="None" name="stopType" />
+        <Param val="" valType="code" updates="constant" name="stopVal" />
+        <Param val="last key" valType="str" updates="constant" name="store" />
+        <Param val="False" valType="bool" updates="constant" name="storeCorrect" />
+        <Param val="True" valType="bool" updates="constant" name="syncScreenRefresh" />
+      </KeyboardComponent>
+    </Routine>
+    <Routine name="score_test">
+      <RoutineSettingsComponent name="score_test" plugin="None">
+        <Param val="none" valType="str" updates="None" name="backgroundFit" />
+        <Param val="" valType="str" updates="None" name="backgroundImg" />
+        <Param val="$[0,0,0]" valType="color" updates="None" name="color" />
+        <Param val="rgb" valType="str" updates="None" name="colorSpace" />
+        <Param val="" valType="str" updates="constant" name="desc" />
+        <Param val="False" valType="bool" updates="None" name="disabled" />
+        <Param val="" valType="code" updates="None" name="durationEstim" />
+        <Param val="False" valType="code" updates="None" name="forceNonSlip" />
+        <Param val="score_test" valType="code" updates="None" name="name" />
+        <Param val="True" valType="bool" updates="None" name="saveStartStop" />
+        <Param val="" valType="code" updates="constant" name="skipIf" />
+        <Param val="duration (s)" valType="str" updates="None" name="stopType" />
+        <Param val="" valType="code" updates="constant" name="stopVal" />
+        <Param val="False" valType="bool" updates="None" name="useWindowParams" />
+      </RoutineSettingsComponent>
+      <TextboxComponent name="textbox_3" plugin="None">
+        <Param val="center" valType="str" updates="constant" name="alignment" />
+        <Param val="center" valType="str" updates="constant" name="anchor" />
+        <Param val="True" valType="bool" updates="constant" name="autoLog" />
+        <Param val="False" valType="bool" updates="constant" name="bold" />
+        <Param val="None" valType="color" updates="constant" name="borderColor" />
+        <Param val="2" valType="num" updates="constant" name="borderWidth" />
+        <Param val="white" valType="color" updates="constant" name="color" />
+        <Param val="rgb" valType="str" updates="constant" name="colorSpace" />
+        <Param val="1" valType="num" updates="constant" name="contrast" />
+        <Param val="False" valType="bool" updates="None" name="disabled" />
+        <Param val="False" valType="code" updates="constant" name="draggable" />
+        <Param val="" valType="code" updates="None" name="durationEstim" />
+        <Param val="False" valType="bool" updates="constant" name="editable" />
+        <Param val="None" valType="color" updates="constant" name="fillColor" />
+        <Param val="False" valType="bool" updates="constant" name="flipHoriz" />
+        <Param val="False" valType="bool" updates="constant" name="flipVert" />
+        <Param val="Arial" valType="str" updates="constant" name="font" />
+        <Param val="md" valType="str" updates="None" name="formattingSyntax" />
+        <Param val="False" valType="bool" updates="constant" name="italic" />
+        <Param val="LTR" valType="str" updates="None" name="languageStyle" />
+        <Param val="0.04" valType="num" updates="constant" name="letterHeight" />
+        <Param val="1.0" valType="num" updates="constant" name="lineSpacing" />
+        <Param val="textbox_3" valType="code" updates="None" name="name" />
+        <Param val="" valType="num" updates="constant" name="opacity" />
+        <Param val="0" valType="num" updates="constant" name="ori" />
+        <Param val="visible" valType="str" updates="constant" name="overflow" />
+        <Param val="0" valType="num" updates="constant" name="padding" />
+        <Param val="Type here..." valType="str" updates="constant" name="placeholder" />
+        <Param val="(0, 0)" valType="list" updates="constant" name="pos" />
+        <Param val="True" valType="bool" updates="None" name="saveStartStop" />
+        <Param val="(1.2, 0.9)" valType="list" updates="constant" name="size" />
+        <Param val="" valType="list" updates="constant" name="speechPoint" />
+        <Param val="" valType="code" updates="None" name="startEstim" />
+        <Param val="time (s)" valType="str" updates="None" name="startType" />
+        <Param val="0.0" valType="code" updates="None" name="startVal" />
+        <Param val="duration (s)" valType="str" updates="None" name="stopType" />
+        <Param val="" valType="code" updates="constant" name="stopVal" />
+        <Param val="True" valType="bool" updates="None" name="syncScreenRefresh" />
+        <Param val="La partita è stata un classico.&amp;#10;&amp;#10;Please Input your answer using the number keys&amp;#10;&amp;#10;​1. The people was close  &amp;#10;​2. The game was a classic.  &amp;#10;​3. The party had a clash  &amp;#10;​4. Power ran to the computer" valType="str" updates="constant" name="text" />
+        <Param val="from exp settings" valType="str" updates="None" name="units" />
+        <Param val="" valType="code" updates="None" name="validator" />
+      </TextboxComponent>
+      <KeyboardComponent name="key_resp_3" plugin="None">
+        <Param val="'1','2','3','4'" valType="list" updates="constant" name="allowedKeys" />
+        <Param val="" valType="str" updates="constant" name="correctAns" />
+        <Param val="False" valType="bool" updates="None" name="disabled" />
+        <Param val="True" valType="bool" updates="constant" name="discard previous" />
+        <Param val="" valType="code" updates="None" name="durationEstim" />
+        <Param val="True" valType="bool" updates="constant" name="forceEndRoutine" />
+        <Param val="key_resp_3" valType="code" updates="None" name="name" />
+        <Param val="press" valType="str" updates="constant" name="registerOn" />
+        <Param val="False" valType="bool" updates="None" name="saveStartStop" />
+        <Param val="" valType="code" updates="None" name="startEstim" />
+        <Param val="time (s)" valType="str" updates="None" name="startType" />
+        <Param val="0.0" valType="code" updates="None" name="startVal" />
+        <Param val="duration (s)" valType="str" updates="None" name="stopType" />
+        <Param val="" valType="code" updates="constant" name="stopVal" />
+        <Param val="last key" valType="str" updates="constant" name="store" />
+        <Param val="False" valType="bool" updates="constant" name="storeCorrect" />
+        <Param val="True" valType="bool" updates="constant" name="syncScreenRefresh" />
+      </KeyboardComponent>
+    </Routine>
+    <Routine name="conf_test">
+      <RoutineSettingsComponent name="conf_test" plugin="None">
+        <Param val="none" valType="str" updates="None" name="backgroundFit" />
+        <Param val="" valType="str" updates="None" name="backgroundImg" />
+        <Param val="$[0,0,0]" valType="color" updates="None" name="color" />
+        <Param val="rgb" valType="str" updates="None" name="colorSpace" />
+        <Param val="" valType="str" updates="constant" name="desc" />
+        <Param val="False" valType="bool" updates="None" name="disabled" />
+        <Param val="" valType="code" updates="None" name="durationEstim" />
+        <Param val="False" valType="code" updates="None" name="forceNonSlip" />
+        <Param val="conf_test" valType="code" updates="None" name="name" />
+        <Param val="True" valType="bool" updates="None" name="saveStartStop" />
+        <Param val="" valType="code" updates="constant" name="skipIf" />
+        <Param val="duration (s)" valType="str" updates="None" name="stopType" />
+        <Param val="" valType="code" updates="constant" name="stopVal" />
+        <Param val="False" valType="bool" updates="None" name="useWindowParams" />
+      </RoutineSettingsComponent>
+      <TextboxComponent name="textbox_4" plugin="None">
+        <Param val="center" valType="str" updates="constant" name="alignment" />
+        <Param val="center" valType="str" updates="constant" name="anchor" />
+        <Param val="True" valType="bool" updates="constant" name="autoLog" />
+        <Param val="False" valType="bool" updates="constant" name="bold" />
+        <Param val="None" valType="color" updates="constant" name="borderColor" />
+        <Param val="2" valType="num" updates="constant" name="borderWidth" />
+        <Param val="white" valType="color" updates="constant" name="color" />
+        <Param val="rgb" valType="str" updates="constant" name="colorSpace" />
+        <Param val="1" valType="num" updates="constant" name="contrast" />
+        <Param val="False" valType="bool" updates="None" name="disabled" />
+        <Param val="False" valType="code" updates="constant" name="draggable" />
+        <Param val="" valType="code" updates="None" name="durationEstim" />
+        <Param val="False" valType="bool" updates="constant" name="editable" />
+        <Param val="None" valType="color" updates="constant" name="fillColor" />
+        <Param val="False" valType="bool" updates="constant" name="flipHoriz" />
+        <Param val="False" valType="bool" updates="constant" name="flipVert" />
+        <Param val="Arial" valType="str" updates="constant" name="font" />
+        <Param val="md" valType="str" updates="None" name="formattingSyntax" />
+        <Param val="False" valType="bool" updates="constant" name="italic" />
+        <Param val="LTR" valType="str" updates="None" name="languageStyle" />
+        <Param val="0.04" valType="num" updates="constant" name="letterHeight" />
+        <Param val="1.0" valType="num" updates="constant" name="lineSpacing" />
+        <Param val="textbox_4" valType="code" updates="None" name="name" />
+        <Param val="" valType="num" updates="constant" name="opacity" />
+        <Param val="0" valType="num" updates="constant" name="ori" />
+        <Param val="visible" valType="str" updates="constant" name="overflow" />
+        <Param val="0" valType="num" updates="constant" name="padding" />
+        <Param val="Type here..." valType="str" updates="constant" name="placeholder" />
+        <Param val="(0, 0)" valType="list" updates="constant" name="pos" />
+        <Param val="True" valType="bool" updates="None" name="saveStartStop" />
+        <Param val="(1.2, 0.9)" valType="list" updates="constant" name="size" />
+        <Param val="" valType="list" updates="constant" name="speechPoint" />
+        <Param val="" valType="code" updates="None" name="startEstim" />
+        <Param val="time (s)" valType="str" updates="None" name="startType" />
+        <Param val="0.0" valType="code" updates="None" name="startVal" />
+        <Param val="duration (s)" valType="str" updates="None" name="stopType" />
+        <Param val="" valType="code" updates="constant" name="stopVal" />
+        <Param val="True" valType="bool" updates="None" name="syncScreenRefresh" />
+        <Param val="La partita è stata un classico.&amp;#10;&amp;#10;How well do you think you understand this phrase?  &amp;#10;Please Input your confidence using the number keys.  &amp;#10;With 5 being the most, and 1 being the least." valType="str" updates="constant" name="text" />
+        <Param val="from exp settings" valType="str" updates="None" name="units" />
+        <Param val="" valType="code" updates="None" name="validator" />
+      </TextboxComponent>
+      <KeyboardComponent name="key_resp_4" plugin="None">
+        <Param val="'1','2','3','4','5'" valType="list" updates="constant" name="allowedKeys" />
+        <Param val="" valType="str" updates="constant" name="correctAns" />
+        <Param val="False" valType="bool" updates="None" name="disabled" />
+        <Param val="True" valType="bool" updates="constant" name="discard previous" />
+        <Param val="" valType="code" updates="None" name="durationEstim" />
+        <Param val="True" valType="bool" updates="constant" name="forceEndRoutine" />
+        <Param val="key_resp_4" valType="code" updates="None" name="name" />
+        <Param val="press" valType="str" updates="constant" name="registerOn" />
+        <Param val="False" valType="bool" updates="None" name="saveStartStop" />
+        <Param val="" valType="code" updates="None" name="startEstim" />
+        <Param val="time (s)" valType="str" updates="None" name="startType" />
+        <Param val="0.0" valType="code" updates="None" name="startVal" />
+        <Param val="duration (s)" valType="str" updates="None" name="stopType" />
+        <Param val="" valType="code" updates="constant" name="stopVal" />
+        <Param val="last key" valType="str" updates="constant" name="store" />
+        <Param val="False" valType="bool" updates="constant" name="storeCorrect" />
+        <Param val="True" valType="bool" updates="constant" name="syncScreenRefresh" />
+      </KeyboardComponent>
+    </Routine>
+    <Routine name="trials_start">
+      <RoutineSettingsComponent name="trials_start" plugin="None">
+        <Param val="none" valType="str" updates="None" name="backgroundFit" />
+        <Param val="" valType="str" updates="None" name="backgroundImg" />
+        <Param val="$[0,0,0]" valType="color" updates="None" name="color" />
+        <Param val="rgb" valType="str" updates="None" name="colorSpace" />
+        <Param val="" valType="str" updates="constant" name="desc" />
+        <Param val="False" valType="bool" updates="None" name="disabled" />
+        <Param val="" valType="code" updates="None" name="durationEstim" />
+        <Param val="False" valType="code" updates="None" name="forceNonSlip" />
+        <Param val="trials_start" valType="code" updates="None" name="name" />
+        <Param val="True" valType="bool" updates="None" name="saveStartStop" />
+        <Param val="" valType="code" updates="constant" name="skipIf" />
+        <Param val="duration (s)" valType="str" updates="None" name="stopType" />
+        <Param val="" valType="code" updates="constant" name="stopVal" />
+        <Param val="False" valType="bool" updates="None" name="useWindowParams" />
+      </RoutineSettingsComponent>
+      <TextboxComponent name="startmessage" plugin="None">
+        <Param val="center" valType="str" updates="constant" name="alignment" />
+        <Param val="center" valType="str" updates="constant" name="anchor" />
+        <Param val="True" valType="bool" updates="constant" name="autoLog" />
+        <Param val="False" valType="bool" updates="constant" name="bold" />
+        <Param val="None" valType="color" updates="constant" name="borderColor" />
+        <Param val="2" valType="num" updates="constant" name="borderWidth" />
+        <Param val="white" valType="color" updates="constant" name="color" />
+        <Param val="rgb" valType="str" updates="constant" name="colorSpace" />
+        <Param val="1" valType="num" updates="constant" name="contrast" />
+        <Param val="False" valType="bool" updates="None" name="disabled" />
+        <Param val="False" valType="code" updates="constant" name="draggable" />
+        <Param val="" valType="code" updates="None" name="durationEstim" />
+        <Param val="False" valType="bool" updates="constant" name="editable" />
+        <Param val="None" valType="color" updates="constant" name="fillColor" />
+        <Param val="False" valType="bool" updates="constant" name="flipHoriz" />
+        <Param val="False" valType="bool" updates="constant" name="flipVert" />
+        <Param val="Arial" valType="str" updates="constant" name="font" />
+        <Param val="md" valType="str" updates="None" name="formattingSyntax" />
+        <Param val="False" valType="bool" updates="constant" name="italic" />
+        <Param val="LTR" valType="str" updates="None" name="languageStyle" />
+        <Param val="0.04" valType="num" updates="constant" name="letterHeight" />
+        <Param val="0.75" valType="num" updates="constant" name="lineSpacing" />
+        <Param val="startmessage" valType="code" updates="None" name="name" />
+        <Param val="" valType="num" updates="constant" name="opacity" />
+        <Param val="0" valType="num" updates="constant" name="ori" />
+        <Param val="visible" valType="str" updates="constant" name="overflow" />
+        <Param val="0" valType="num" updates="constant" name="padding" />
+        <Param val="Type here..." valType="str" updates="constant" name="placeholder" />
+        <Param val="(0, 0)" valType="list" updates="constant" name="pos" />
+        <Param val="True" valType="bool" updates="None" name="saveStartStop" />
+        <Param val="(1.2, 0.9)" valType="list" updates="constant" name="size" />
+        <Param val="" valType="list" updates="constant" name="speechPoint" />
+        <Param val="" valType="code" updates="None" name="startEstim" />
+        <Param val="time (s)" valType="str" updates="None" name="startType" />
+        <Param val="0.0" valType="code" updates="None" name="startVal" />
+        <Param val="duration (s)" valType="str" updates="None" name="stopType" />
+        <Param val="" valType="code" updates="constant" name="stopVal" />
+        <Param val="True" valType="bool" updates="None" name="syncScreenRefresh" />
+        <Param val="Great! Now the actual experiment can begin&amp;#10;&amp;#10;&amp;#10;When its just the sentence, input you confidence from 1 to 5&amp;#10;&amp;#10;&amp;#10;Then use 1 to 4 to select the answer you believe it is.&amp;#10;&amp;#10;&amp;#10;Top left is 1, Top right is 2, Bottom left is 3, Bottom right is 4&amp;#10;&amp;#10;&amp;#10;Press Space to start." valType="str" updates="constant" name="text" />
+        <Param val="from exp settings" valType="str" updates="None" name="units" />
+        <Param val="" valType="code" updates="None" name="validator" />
+      </TextboxComponent>
+      <KeyboardComponent name="key_resp_5" plugin="None">
+        <Param val="'space'" valType="list" updates="constant" name="allowedKeys" />
+        <Param val="" valType="str" updates="constant" name="correctAns" />
+        <Param val="False" valType="bool" updates="None" name="disabled" />
+        <Param val="True" valType="bool" updates="constant" name="discard previous" />
+        <Param val="" valType="code" updates="None" name="durationEstim" />
+        <Param val="True" valType="bool" updates="constant" name="forceEndRoutine" />
+        <Param val="key_resp_5" valType="code" updates="None" name="name" />
+        <Param val="press" valType="str" updates="constant" name="registerOn" />
+        <Param val="False" valType="bool" updates="None" name="saveStartStop" />
+        <Param val="" valType="code" updates="None" name="startEstim" />
+        <Param val="time (s)" valType="str" updates="None" name="startType" />
+        <Param val="0.0" valType="code" updates="None" name="startVal" />
+        <Param val="duration (s)" valType="str" updates="None" name="stopType" />
+        <Param val="" valType="code" updates="constant" name="stopVal" />
+        <Param val="last key" valType="str" updates="constant" name="store" />
+        <Param val="False" valType="bool" updates="constant" name="storeCorrect" />
+        <Param val="True" valType="bool" updates="constant" name="syncScreenRefresh" />
+      </KeyboardComponent>
+    </Routine>
+    <Routine name="standard_trial">
+      <RoutineSettingsComponent name="standard_trial" plugin="None">
+        <Param val="none" valType="str" updates="None" name="backgroundFit" />
+        <Param val="" valType="str" updates="None" name="backgroundImg" />
+        <Param val="$[0,0,0]" valType="color" updates="None" name="color" />
+        <Param val="rgb" valType="str" updates="None" name="colorSpace" />
+        <Param val="" valType="str" updates="constant" name="desc" />
+        <Param val="False" valType="bool" updates="None" name="disabled" />
+        <Param val="" valType="code" updates="None" name="durationEstim" />
+        <Param val="False" valType="code" updates="None" name="forceNonSlip" />
+        <Param val="standard_trial" valType="code" updates="None" name="name" />
+        <Param val="True" valType="bool" updates="None" name="saveStartStop" />
+        <Param val="" valType="code" updates="constant" name="skipIf" />
+        <Param val="duration (s)" valType="str" updates="None" name="stopType" />
+        <Param val="" valType="code" updates="constant" name="stopVal" />
+        <Param val="False" valType="bool" updates="None" name="useWindowParams" />
+      </RoutineSettingsComponent>
+      <TextboxComponent name="textbox_5" plugin="None">
+        <Param val="center" valType="str" updates="constant" name="alignment" />
+        <Param val="center" valType="str" updates="constant" name="anchor" />
+        <Param val="True" valType="bool" updates="constant" name="autoLog" />
+        <Param val="False" valType="bool" updates="constant" name="bold" />
+        <Param val="None" valType="color" updates="constant" name="borderColor" />
+        <Param val="2" valType="num" updates="constant" name="borderWidth" />
+        <Param val="white" valType="color" updates="constant" name="color" />
+        <Param val="rgb" valType="str" updates="constant" name="colorSpace" />
+        <Param val="1" valType="num" updates="constant" name="contrast" />
+        <Param val="False" valType="bool" updates="None" name="disabled" />
+        <Param val="False" valType="code" updates="constant" name="draggable" />
+        <Param val="" valType="code" updates="None" name="durationEstim" />
+        <Param val="False" valType="bool" updates="constant" name="editable" />
+        <Param val="None" valType="color" updates="constant" name="fillColor" />
+        <Param val="False" valType="bool" updates="constant" name="flipHoriz" />
+        <Param val="False" valType="bool" updates="constant" name="flipVert" />
+        <Param val="Arial" valType="str" updates="constant" name="font" />
+        <Param val="md" valType="str" updates="None" name="formattingSyntax" />
+        <Param val="False" valType="bool" updates="constant" name="italic" />
+        <Param val="LTR" valType="str" updates="None" name="languageStyle" />
+        <Param val="0.05" valType="num" updates="constant" name="letterHeight" />
+        <Param val="1.0" valType="num" updates="constant" name="lineSpacing" />
+        <Param val="textbox_5" valType="code" updates="None" name="name" />
+        <Param val="" valType="num" updates="constant" name="opacity" />
+        <Param val="0" valType="num" updates="constant" name="ori" />
+        <Param val="visible" valType="str" updates="constant" name="overflow" />
+        <Param val="0" valType="num" updates="constant" name="padding" />
+        <Param val="Type here..." valType="str" updates="constant" name="placeholder" />
+        <Param val="(0, 0)" valType="list" updates="constant" name="pos" />
+        <Param val="True" valType="bool" updates="None" name="saveStartStop" />
+        <Param val="(1.2, 0.3)" valType="list" updates="constant" name="size" />
+        <Param val="" valType="list" updates="constant" name="speechPoint" />
+        <Param val="" valType="code" updates="None" name="startEstim" />
+        <Param val="time (s)" valType="str" updates="None" name="startType" />
+        <Param val="0.0" valType="code" updates="None" name="startVal" />
+        <Param val="duration (s)" valType="str" updates="None" name="stopType" />
+        <Param val="" valType="code" updates="constant" name="stopVal" />
+        <Param val="True" valType="bool" updates="None" name="syncScreenRefresh" />
+        <Param val="$sent" valType="str" updates="set every repeat" name="text" />
+        <Param val="from exp settings" valType="str" updates="None" name="units" />
+        <Param val="" valType="code" updates="None" name="validator" />
+      </TextboxComponent>
+      <KeyboardComponent name="key_resp_6" plugin="None">
+        <Param val="'1','2','3','4','5'" valType="list" updates="constant" name="allowedKeys" />
+        <Param val="" valType="str" updates="constant" name="correctAns" />
+        <Param val="False" valType="bool" updates="None" name="disabled" />
+        <Param val="True" valType="bool" updates="constant" name="discard previous" />
+        <Param val="" valType="code" updates="None" name="durationEstim" />
+        <Param val="True" valType="bool" updates="constant" name="forceEndRoutine" />
+        <Param val="key_resp_6" valType="code" updates="None" name="name" />
+        <Param val="press" valType="str" updates="constant" name="registerOn" />
+        <Param val="False" valType="bool" updates="None" name="saveStartStop" />
+        <Param val="" valType="code" updates="None" name="startEstim" />
+        <Param val="time (s)" valType="str" updates="None" name="startType" />
+        <Param val="0.0" valType="code" updates="None" name="startVal" />
+        <Param val="duration (s)" valType="str" updates="None" name="stopType" />
+        <Param val="" valType="code" updates="constant" name="stopVal" />
+        <Param val="last key" valType="str" updates="constant" name="store" />
+        <Param val="False" valType="bool" updates="constant" name="storeCorrect" />
+        <Param val="True" valType="bool" updates="constant" name="syncScreenRefresh" />
+      </KeyboardComponent>
+      <TextComponent name="text_2" plugin="None">
+        <Param val="white" valType="color" updates="constant" name="color" />
+        <Param val="rgb" valType="str" updates="constant" name="colorSpace" />
+        <Param val="1" valType="num" updates="constant" name="contrast" />
+        <Param val="False" valType="bool" updates="None" name="disabled" />
+        <Param val="False" valType="code" updates="constant" name="draggable" />
+        <Param val="" valType="code" updates="None" name="durationEstim" />
+        <Param val="None" valType="str" updates="constant" name="flip" />
+        <Param val="Arial" valType="str" updates="constant" name="font" />
+        <Param val="LTR" valType="str" updates="None" name="languageStyle" />
+        <Param val="0.05" valType="num" updates="constant" name="letterHeight" />
+        <Param val="text_2" valType="code" updates="None" name="name" />
+        <Param val="" valType="num" updates="constant" name="opacity" />
+        <Param val="0" valType="num" updates="constant" name="ori" />
+        <Param val="(0, -0.25)" valType="list" updates="constant" name="pos" />
+        <Param val="True" valType="bool" updates="None" name="saveStartStop" />
+        <Param val="" valType="code" updates="None" name="startEstim" />
+        <Param val="time (s)" valType="str" updates="None" name="startType" />
+        <Param val="0.0" valType="code" updates="None" name="startVal" />
+        <Param val="duration (s)" valType="str" updates="None" name="stopType" />
+        <Param val="" valType="code" updates="constant" name="stopVal" />
+        <Param val="True" valType="bool" updates="None" name="syncScreenRefresh" />
+        <Param val="1 - Least Confident&amp;#10;5 - Most Confident" valType="str" updates="constant" name="text" />
+        <Param val="from exp settings" valType="str" updates="None" name="units" />
+        <Param val="" valType="code" updates="None" name="validator" />
+        <Param val="" valType="num" updates="constant" name="wrapWidth" />
+      </TextComponent>
+    </Routine>
+    <Routine name="standard_test">
+      <RoutineSettingsComponent name="standard_test" plugin="None">
+        <Param val="none" valType="str" updates="None" name="backgroundFit" />
+        <Param val="" valType="str" updates="None" name="backgroundImg" />
+        <Param val="$[0,0,0]" valType="color" updates="None" name="color" />
+        <Param val="rgb" valType="str" updates="None" name="colorSpace" />
+        <Param val="" valType="str" updates="constant" name="desc" />
+        <Param val="False" valType="bool" updates="None" name="disabled" />
+        <Param val="" valType="code" updates="None" name="durationEstim" />
+        <Param val="False" valType="code" updates="None" name="forceNonSlip" />
+        <Param val="standard_test" valType="code" updates="None" name="name" />
+        <Param val="True" valType="bool" updates="None" name="saveStartStop" />
+        <Param val="" valType="code" updates="constant" name="skipIf" />
+        <Param val="duration (s)" valType="str" updates="None" name="stopType" />
+        <Param val="" valType="code" updates="constant" name="stopVal" />
+        <Param val="False" valType="bool" updates="None" name="useWindowParams" />
+      </RoutineSettingsComponent>
+      <KeyboardComponent name="key_resp_7" plugin="None">
+        <Param val="'1','2','3','4'" valType="list" updates="constant" name="allowedKeys" />
+        <Param val="$corr_ans_num" valType="str" updates="constant" name="correctAns" />
+        <Param val="False" valType="bool" updates="None" name="disabled" />
+        <Param val="True" valType="bool" updates="constant" name="discard previous" />
+        <Param val="" valType="code" updates="None" name="durationEstim" />
+        <Param val="True" valType="bool" updates="constant" name="forceEndRoutine" />
+        <Param val="key_resp_7" valType="code" updates="None" name="name" />
+        <Param val="press" valType="str" updates="constant" name="registerOn" />
+        <Param val="False" valType="bool" updates="None" name="saveStartStop" />
+        <Param val="" valType="code" updates="None" name="startEstim" />
+        <Param val="time (s)" valType="str" updates="None" name="startType" />
+        <Param val="0.0" valType="code" updates="None" name="startVal" />
+        <Param val="duration (s)" valType="str" updates="None" name="stopType" />
+        <Param val="" valType="code" updates="constant" name="stopVal" />
+        <Param val="last key" valType="str" updates="constant" name="store" />
+        <Param val="True" valType="bool" updates="constant" name="storeCorrect" />
+        <Param val="True" valType="bool" updates="constant" name="syncScreenRefresh" />
+      </KeyboardComponent>
+      <TextComponent name="ans1" plugin="None">
+        <Param val="white" valType="color" updates="constant" name="color" />
+        <Param val="rgb" valType="str" updates="constant" name="colorSpace" />
+        <Param val="1" valType="num" updates="constant" name="contrast" />
+        <Param val="False" valType="bool" updates="None" name="disabled" />
+        <Param val="False" valType="code" updates="constant" name="draggable" />
+        <Param val="" valType="code" updates="None" name="durationEstim" />
+        <Param val="None" valType="str" updates="constant" name="flip" />
+        <Param val="Arial" valType="str" updates="constant" name="font" />
+        <Param val="LTR" valType="str" updates="None" name="languageStyle" />
+        <Param val="0.04" valType="num" updates="constant" name="letterHeight" />
+        <Param val="ans1" valType="code" updates="None" name="name" />
+        <Param val="" valType="num" updates="constant" name="opacity" />
+        <Param val="0" valType="num" updates="constant" name="ori" />
+        <Param val="(-0.4, 0.25)" valType="list" updates="constant" name="pos" />
+        <Param val="True" valType="bool" updates="None" name="saveStartStop" />
+        <Param val="" valType="code" updates="None" name="startEstim" />
+        <Param val="time (s)" valType="str" updates="None" name="startType" />
+        <Param val="0.0" valType="code" updates="None" name="startVal" />
+        <Param val="duration (s)" valType="str" updates="None" name="stopType" />
+        <Param val="" valType="code" updates="constant" name="stopVal" />
+        <Param val="True" valType="bool" updates="None" name="syncScreenRefresh" />
+        <Param val="$sen1" valType="str" updates="set every repeat" name="text" />
+        <Param val="from exp settings" valType="str" updates="None" name="units" />
+        <Param val="" valType="code" updates="None" name="validator" />
+        <Param val="0.5" valType="num" updates="constant" name="wrapWidth" />
+      </TextComponent>
+      <TextComponent name="ans2" plugin="None">
+        <Param val="white" valType="color" updates="constant" name="color" />
+        <Param val="rgb" valType="str" updates="constant" name="colorSpace" />
+        <Param val="1" valType="num" updates="constant" name="contrast" />
+        <Param val="False" valType="bool" updates="None" name="disabled" />
+        <Param val="False" valType="code" updates="constant" name="draggable" />
+        <Param val="" valType="code" updates="None" name="durationEstim" />
+        <Param val="None" valType="str" updates="constant" name="flip" />
+        <Param val="Arial" valType="str" updates="constant" name="font" />
+        <Param val="LTR" valType="str" updates="None" name="languageStyle" />
+        <Param val="0.04" valType="num" updates="constant" name="letterHeight" />
+        <Param val="ans2" valType="code" updates="None" name="name" />
+        <Param val="" valType="num" updates="constant" name="opacity" />
+        <Param val="0" valType="num" updates="constant" name="ori" />
+        <Param val="(0.4, 0.25)" valType="list" updates="constant" name="pos" />
+        <Param val="True" valType="bool" updates="None" name="saveStartStop" />
+        <Param val="" valType="code" updates="None" name="startEstim" />
+        <Param val="time (s)" valType="str" updates="None" name="startType" />
+        <Param val="0.0" valType="code" updates="None" name="startVal" />
+        <Param val="duration (s)" valType="str" updates="None" name="stopType" />
+        <Param val="" valType="code" updates="constant" name="stopVal" />
+        <Param val="True" valType="bool" updates="None" name="syncScreenRefresh" />
+        <Param val="$sen2" valType="str" updates="set every repeat" name="text" />
+        <Param val="from exp settings" valType="str" updates="None" name="units" />
+        <Param val="" valType="code" updates="None" name="validator" />
+        <Param val="0.5" valType="num" updates="constant" name="wrapWidth" />
+      </TextComponent>
+      <TextComponent name="ans3" plugin="None">
+        <Param val="white" valType="color" updates="constant" name="color" />
+        <Param val="rgb" valType="str" updates="constant" name="colorSpace" />
+        <Param val="1" valType="num" updates="constant" name="contrast" />
+        <Param val="False" valType="bool" updates="None" name="disabled" />
+        <Param val="False" valType="code" updates="constant" name="draggable" />
+        <Param val="" valType="code" updates="None" name="durationEstim" />
+        <Param val="None" valType="str" updates="constant" name="flip" />
+        <Param val="Arial" valType="str" updates="constant" name="font" />
+        <Param val="LTR" valType="str" updates="None" name="languageStyle" />
+        <Param val="0.04" valType="num" updates="constant" name="letterHeight" />
+        <Param val="ans3" valType="code" updates="None" name="name" />
+        <Param val="" valType="num" updates="constant" name="opacity" />
+        <Param val="0" valType="num" updates="constant" name="ori" />
+        <Param val="(-0.4, -0.25)" valType="list" updates="constant" name="pos" />
+        <Param val="True" valType="bool" updates="None" name="saveStartStop" />
+        <Param val="" valType="code" updates="None" name="startEstim" />
+        <Param val="time (s)" valType="str" updates="None" name="startType" />
+        <Param val="0.0" valType="code" updates="None" name="startVal" />
+        <Param val="duration (s)" valType="str" updates="None" name="stopType" />
+        <Param val="" valType="code" updates="constant" name="stopVal" />
+        <Param val="True" valType="bool" updates="None" name="syncScreenRefresh" />
+        <Param val="$sen3" valType="str" updates="set every repeat" name="text" />
+        <Param val="from exp settings" valType="str" updates="None" name="units" />
+        <Param val="" valType="code" updates="None" name="validator" />
+        <Param val="0.5" valType="num" updates="constant" name="wrapWidth" />
+      </TextComponent>
+      <TextComponent name="ans4" plugin="None">
+        <Param val="white" valType="color" updates="constant" name="color" />
+        <Param val="rgb" valType="str" updates="constant" name="colorSpace" />
+        <Param val="1" valType="num" updates="constant" name="contrast" />
+        <Param val="False" valType="bool" updates="None" name="disabled" />
+        <Param val="False" valType="code" updates="constant" name="draggable" />
+        <Param val="" valType="code" updates="None" name="durationEstim" />
+        <Param val="None" valType="str" updates="constant" name="flip" />
+        <Param val="Arial" valType="str" updates="constant" name="font" />
+        <Param val="LTR" valType="str" updates="None" name="languageStyle" />
+        <Param val="0.04" valType="num" updates="constant" name="letterHeight" />
+        <Param val="ans4" valType="code" updates="None" name="name" />
+        <Param val="" valType="num" updates="constant" name="opacity" />
+        <Param val="0" valType="num" updates="constant" name="ori" />
+        <Param val="(0.4, -0.25)" valType="list" updates="constant" name="pos" />
+        <Param val="True" valType="bool" updates="None" name="saveStartStop" />
+        <Param val="" valType="code" updates="None" name="startEstim" />
+        <Param val="time (s)" valType="str" updates="None" name="startType" />
+        <Param val="0.0" valType="code" updates="None" name="startVal" />
+        <Param val="duration (s)" valType="str" updates="None" name="stopType" />
+        <Param val="" valType="code" updates="constant" name="stopVal" />
+        <Param val="True" valType="bool" updates="None" name="syncScreenRefresh" />
+        <Param val="$sen4" valType="str" updates="set every repeat" name="text" />
+        <Param val="from exp settings" valType="str" updates="None" name="units" />
+        <Param val="" valType="code" updates="None" name="validator" />
+        <Param val="0.5" valType="num" updates="constant" name="wrapWidth" />
+      </TextComponent>
+      <TextComponent name="orig_sent" plugin="None">
+        <Param val="white" valType="color" updates="constant" name="color" />
+        <Param val="rgb" valType="str" updates="constant" name="colorSpace" />
+        <Param val="1" valType="num" updates="constant" name="contrast" />
+        <Param val="False" valType="bool" updates="None" name="disabled" />
+        <Param val="False" valType="code" updates="constant" name="draggable" />
+        <Param val="" valType="code" updates="None" name="durationEstim" />
+        <Param val="None" valType="str" updates="constant" name="flip" />
+        <Param val="Arial" valType="str" updates="constant" name="font" />
+        <Param val="LTR" valType="str" updates="None" name="languageStyle" />
+        <Param val="0.05" valType="num" updates="constant" name="letterHeight" />
+        <Param val="orig_sent" valType="code" updates="None" name="name" />
+        <Param val="" valType="num" updates="constant" name="opacity" />
+        <Param val="0" valType="num" updates="constant" name="ori" />
+        <Param val="(0, 0)" valType="list" updates="constant" name="pos" />
+        <Param val="True" valType="bool" updates="None" name="saveStartStop" />
+        <Param val="" valType="code" updates="None" name="startEstim" />
+        <Param val="time (s)" valType="str" updates="None" name="startType" />
+        <Param val="0.0" valType="code" updates="None" name="startVal" />
+        <Param val="duration (s)" valType="str" updates="None" name="stopType" />
+        <Param val="" valType="code" updates="constant" name="stopVal" />
+        <Param val="True" valType="bool" updates="None" name="syncScreenRefresh" />
+        <Param val="$sent" valType="str" updates="set every repeat" name="text" />
+        <Param val="from exp settings" valType="str" updates="None" name="units" />
+        <Param val="" valType="code" updates="None" name="validator" />
+        <Param val="0.5" valType="num" updates="constant" name="wrapWidth" />
+      </TextComponent>
+      <CodeComponent name="code" plugin="None">
+        <Param val="" valType="extendedCode" updates="constant" name="Before Experiment" />
+        <Param val="" valType="extendedCode" updates="constant" name="Before JS Experiment" />
+        <Param val="nCorr = 0&amp;#10;nTrials = 0&amp;#10;accuracy = 0&amp;#10;accText = &quot;&quot;" valType="extendedCode" updates="constant" name="Begin Experiment" />
+        <Param val="nCorr = 0;&amp;#10;nTrials = 0;&amp;#10;accuracy = 0;&amp;#10;accText = &quot;&quot;;" valType="extendedCode" updates="constant" name="Begin JS Experiment" />
+        <Param val="" valType="extendedCode" updates="constant" name="Begin JS Routine" />
+        <Param val="" valType="extendedCode" updates="constant" name="Begin Routine" />
+        <Param val="Both" valType="str" updates="None" name="Code Type" />
+        <Param val="" valType="extendedCode" updates="constant" name="Each Frame" />
+        <Param val="" valType="extendedCode" updates="constant" name="Each JS Frame" />
+        <Param val="" valType="extendedCode" updates="constant" name="End Experiment" />
+        <Param val="" valType="extendedCode" updates="constant" name="End JS Experiment" />
+        <Param val="nTrials += 1;&amp;#10;nCorr += key_resp_7.corr;&amp;#10;accuracy = util.round(((nCorr / nTrials) * 100));&amp;#10;accText = &quot;Accuracy: &quot; + accuracy + &quot;%&quot;;" valType="extendedCode" updates="constant" name="End JS Routine" />
+        <Param val="nTrials += 1&amp;#10;nCorr += key_resp_7.corr&amp;#10;accuracy = round(nCorr / nTrials * 100)&amp;#10;accText = &quot;Accuracy: &quot; + str(accuracy) + &quot;%&quot;" valType="extendedCode" updates="constant" name="End Routine" />
+        <Param val="False" valType="bool" updates="None" name="disabled" />
+        <Param val="code" valType="code" updates="None" name="name" />
+      </CodeComponent>
+    </Routine>
+    <Routine name="thank_you">
+      <RoutineSettingsComponent name="thank_you" plugin="None">
+        <Param val="none" valType="str" updates="None" name="backgroundFit" />
+        <Param val="" valType="str" updates="None" name="backgroundImg" />
+        <Param val="$[0,0,0]" valType="color" updates="None" name="color" />
+        <Param val="rgb" valType="str" updates="None" name="colorSpace" />
+        <Param val="" valType="str" updates="constant" name="desc" />
+        <Param val="False" valType="bool" updates="None" name="disabled" />
+        <Param val="" valType="code" updates="None" name="durationEstim" />
+        <Param val="False" valType="code" updates="None" name="forceNonSlip" />
+        <Param val="thank_you" valType="code" updates="None" name="name" />
+        <Param val="True" valType="bool" updates="None" name="saveStartStop" />
+        <Param val="" valType="code" updates="constant" name="skipIf" />
+        <Param val="duration (s)" valType="str" updates="None" name="stopType" />
+        <Param val="" valType="code" updates="constant" name="stopVal" />
+        <Param val="False" valType="bool" updates="None" name="useWindowParams" />
+      </RoutineSettingsComponent>
+      <TextboxComponent name="textbox_7" plugin="None">
+        <Param val="center" valType="str" updates="constant" name="alignment" />
+        <Param val="center" valType="str" updates="constant" name="anchor" />
+        <Param val="True" valType="bool" updates="constant" name="autoLog" />
+        <Param val="False" valType="bool" updates="constant" name="bold" />
+        <Param val="None" valType="color" updates="constant" name="borderColor" />
+        <Param val="2" valType="num" updates="constant" name="borderWidth" />
+        <Param val="white" valType="color" updates="constant" name="color" />
+        <Param val="rgb" valType="str" updates="constant" name="colorSpace" />
+        <Param val="1" valType="num" updates="constant" name="contrast" />
+        <Param val="False" valType="bool" updates="None" name="disabled" />
+        <Param val="False" valType="code" updates="constant" name="draggable" />
+        <Param val="" valType="code" updates="None" name="durationEstim" />
+        <Param val="False" valType="bool" updates="constant" name="editable" />
+        <Param val="None" valType="color" updates="constant" name="fillColor" />
+        <Param val="False" valType="bool" updates="constant" name="flipHoriz" />
+        <Param val="False" valType="bool" updates="constant" name="flipVert" />
+        <Param val="Arial" valType="str" updates="constant" name="font" />
+        <Param val="md" valType="str" updates="None" name="formattingSyntax" />
+        <Param val="False" valType="bool" updates="constant" name="italic" />
+        <Param val="LTR" valType="str" updates="None" name="languageStyle" />
+        <Param val="0.04" valType="num" updates="constant" name="letterHeight" />
+        <Param val="1.0" valType="num" updates="constant" name="lineSpacing" />
+        <Param val="textbox_7" valType="code" updates="None" name="name" />
+        <Param val="" valType="num" updates="constant" name="opacity" />
+        <Param val="0" valType="num" updates="constant" name="ori" />
+        <Param val="visible" valType="str" updates="constant" name="overflow" />
+        <Param val="0" valType="num" updates="constant" name="padding" />
+        <Param val="Type here..." valType="str" updates="constant" name="placeholder" />
+        <Param val="(0, 0)" valType="list" updates="constant" name="pos" />
+        <Param val="True" valType="bool" updates="None" name="saveStartStop" />
+        <Param val="(1.2, 0.9)" valType="list" updates="constant" name="size" />
+        <Param val="" valType="list" updates="constant" name="speechPoint" />
+        <Param val="" valType="code" updates="None" name="startEstim" />
+        <Param val="time (s)" valType="str" updates="None" name="startType" />
+        <Param val="0.0" valType="code" updates="None" name="startVal" />
+        <Param val="duration (s)" valType="str" updates="None" name="stopType" />
+        <Param val="" valType="code" updates="constant" name="stopVal" />
+        <Param val="True" valType="bool" updates="None" name="syncScreenRefresh" />
+        <Param val="Thank you for your participation!&amp;#10;&amp;#10;The following is your debriefing:&amp;#10;&amp;#10;Press Space to read further." valType="str" updates="constant" name="text" />
+        <Param val="from exp settings" valType="str" updates="None" name="units" />
+        <Param val="" valType="code" updates="None" name="validator" />
+      </TextboxComponent>
+      <KeyboardComponent name="key_resp_8" plugin="None">
+        <Param val="'space'" valType="list" updates="constant" name="allowedKeys" />
+        <Param val="" valType="str" updates="constant" name="correctAns" />
+        <Param val="False" valType="bool" updates="None" name="disabled" />
+        <Param val="True" valType="bool" updates="constant" name="discard previous" />
+        <Param val="" valType="code" updates="None" name="durationEstim" />
+        <Param val="True" valType="bool" updates="constant" name="forceEndRoutine" />
+        <Param val="key_resp_8" valType="code" updates="None" name="name" />
+        <Param val="press" valType="str" updates="constant" name="registerOn" />
+        <Param val="False" valType="bool" updates="None" name="saveStartStop" />
+        <Param val="" valType="code" updates="None" name="startEstim" />
+        <Param val="time (s)" valType="str" updates="None" name="startType" />
+        <Param val="0.0" valType="code" updates="None" name="startVal" />
+        <Param val="duration (s)" valType="str" updates="None" name="stopType" />
+        <Param val="" valType="code" updates="constant" name="stopVal" />
+        <Param val="last key" valType="str" updates="constant" name="store" />
+        <Param val="False" valType="bool" updates="constant" name="storeCorrect" />
+        <Param val="True" valType="bool" updates="constant" name="syncScreenRefresh" />
+      </KeyboardComponent>
+      <TextComponent name="text" plugin="None">
+        <Param val="white" valType="color" updates="constant" name="color" />
+        <Param val="rgb" valType="str" updates="constant" name="colorSpace" />
+        <Param val="1" valType="num" updates="constant" name="contrast" />
+        <Param val="False" valType="bool" updates="None" name="disabled" />
+        <Param val="False" valType="code" updates="constant" name="draggable" />
+        <Param val="" valType="code" updates="None" name="durationEstim" />
+        <Param val="None" valType="str" updates="constant" name="flip" />
+        <Param val="Arial" valType="str" updates="constant" name="font" />
+        <Param val="LTR" valType="str" updates="None" name="languageStyle" />
+        <Param val="0.05" valType="num" updates="constant" name="letterHeight" />
+        <Param val="text" valType="code" updates="None" name="name" />
+        <Param val="" valType="num" updates="constant" name="opacity" />
+        <Param val="0" valType="num" updates="constant" name="ori" />
+        <Param val="(0, 0.25)" valType="list" updates="constant" name="pos" />
+        <Param val="True" valType="bool" updates="None" name="saveStartStop" />
+        <Param val="" valType="code" updates="None" name="startEstim" />
+        <Param val="time (s)" valType="str" updates="None" name="startType" />
+        <Param val="0.0" valType="code" updates="None" name="startVal" />
+        <Param val="duration (s)" valType="str" updates="None" name="stopType" />
+        <Param val="" valType="code" updates="constant" name="stopVal" />
+        <Param val="True" valType="bool" updates="None" name="syncScreenRefresh" />
+        <Param val="$accText" valType="str" updates="set every repeat" name="text" />
+        <Param val="from exp settings" valType="str" updates="None" name="units" />
+        <Param val="" valType="code" updates="None" name="validator" />
+        <Param val="" valType="num" updates="constant" name="wrapWidth" />
+      </TextComponent>
+    </Routine>
+    <Routine name="consent_mes">
+      <RoutineSettingsComponent name="consent_mes" plugin="None">
+        <Param val="none" valType="str" updates="None" name="backgroundFit" />
+        <Param val="" valType="str" updates="None" name="backgroundImg" />
+        <Param val="$[0,0,0]" valType="color" updates="None" name="color" />
+        <Param val="rgb" valType="str" updates="None" name="colorSpace" />
+        <Param val="" valType="str" updates="constant" name="desc" />
+        <Param val="False" valType="bool" updates="None" name="disabled" />
+        <Param val="" valType="code" updates="None" name="durationEstim" />
+        <Param val="False" valType="code" updates="None" name="forceNonSlip" />
+        <Param val="consent_mes" valType="code" updates="None" name="name" />
+        <Param val="True" valType="bool" updates="None" name="saveStartStop" />
+        <Param val="" valType="code" updates="constant" name="skipIf" />
+        <Param val="duration (s)" valType="str" updates="None" name="stopType" />
+        <Param val="" valType="code" updates="constant" name="stopVal" />
+        <Param val="False" valType="bool" updates="None" name="useWindowParams" />
+      </RoutineSettingsComponent>
+      <TextboxComponent name="textbox_6" plugin="None">
+        <Param val="center" valType="str" updates="constant" name="alignment" />
+        <Param val="center" valType="str" updates="constant" name="anchor" />
+        <Param val="True" valType="bool" updates="constant" name="autoLog" />
+        <Param val="False" valType="bool" updates="constant" name="bold" />
+        <Param val="None" valType="color" updates="constant" name="borderColor" />
+        <Param val="2" valType="num" updates="constant" name="borderWidth" />
+        <Param val="white" valType="color" updates="constant" name="color" />
+        <Param val="rgb" valType="str" updates="constant" name="colorSpace" />
+        <Param val="1" valType="num" updates="constant" name="contrast" />
+        <Param val="False" valType="bool" updates="None" name="disabled" />
+        <Param val="False" valType="code" updates="constant" name="draggable" />
+        <Param val="" valType="code" updates="None" name="durationEstim" />
+        <Param val="False" valType="bool" updates="constant" name="editable" />
+        <Param val="None" valType="color" updates="constant" name="fillColor" />
+        <Param val="False" valType="bool" updates="constant" name="flipHoriz" />
+        <Param val="False" valType="bool" updates="constant" name="flipVert" />
+        <Param val="Arial" valType="str" updates="constant" name="font" />
+        <Param val="md" valType="str" updates="None" name="formattingSyntax" />
+        <Param val="False" valType="bool" updates="constant" name="italic" />
+        <Param val="LTR" valType="str" updates="None" name="languageStyle" />
+        <Param val="0.04" valType="num" updates="constant" name="letterHeight" />
+        <Param val="1.0" valType="num" updates="constant" name="lineSpacing" />
+        <Param val="textbox_6" valType="code" updates="None" name="name" />
+        <Param val="" valType="num" updates="constant" name="opacity" />
+        <Param val="0" valType="num" updates="constant" name="ori" />
+        <Param val="visible" valType="str" updates="constant" name="overflow" />
+        <Param val="0" valType="num" updates="constant" name="padding" />
+        <Param val="Type here..." valType="str" updates="constant" name="placeholder" />
+        <Param val="(0, 0)" valType="list" updates="constant" name="pos" />
+        <Param val="True" valType="bool" updates="None" name="saveStartStop" />
+        <Param val="(1.2, 0.9)" valType="list" updates="constant" name="size" />
+        <Param val="" valType="list" updates="constant" name="speechPoint" />
+        <Param val="" valType="code" updates="None" name="startEstim" />
+        <Param val="time (s)" valType="str" updates="None" name="startType" />
+        <Param val="0.0" valType="code" updates="None" name="startVal" />
+        <Param val="duration (s)" valType="str" updates="None" name="stopType" />
+        <Param val="" valType="code" updates="constant" name="stopVal" />
+        <Param val="True" valType="bool" updates="None" name="syncScreenRefresh" />
+        <Param val="My name is Andrew Lehnhardt. I am a Student at the  &amp;#10;University of South Carolina. I am conducting a research study as part of the requirements of my degree in Psychology, and I would like to invite you to participate.&amp;#10;&amp;#10;Press Space to read further" valType="str" updates="constant" name="text" />
+        <Param val="from exp settings" valType="str" updates="None" name="units" />
+        <Param val="" valType="code" updates="None" name="validator" />
+      </TextboxComponent>
+      <KeyboardComponent name="key_resp_9" plugin="None">
+        <Param val="'space'" valType="list" updates="constant" name="allowedKeys" />
+        <Param val="" valType="str" updates="constant" name="correctAns" />
+        <Param val="False" valType="bool" updates="None" name="disabled" />
+        <Param val="True" valType="bool" updates="constant" name="discard previous" />
+        <Param val="" valType="code" updates="None" name="durationEstim" />
+        <Param val="True" valType="bool" updates="constant" name="forceEndRoutine" />
+        <Param val="key_resp_9" valType="code" updates="None" name="name" />
+        <Param val="press" valType="str" updates="constant" name="registerOn" />
+        <Param val="False" valType="bool" updates="None" name="saveStartStop" />
+        <Param val="" valType="code" updates="None" name="startEstim" />
+        <Param val="time (s)" valType="str" updates="None" name="startType" />
+        <Param val="0.0" valType="code" updates="None" name="startVal" />
+        <Param val="duration (s)" valType="str" updates="None" name="stopType" />
+        <Param val="" valType="code" updates="constant" name="stopVal" />
+        <Param val="last key" valType="str" updates="constant" name="store" />
+        <Param val="False" valType="bool" updates="constant" name="storeCorrect" />
+        <Param val="True" valType="bool" updates="constant" name="syncScreenRefresh" />
+      </KeyboardComponent>
+    </Routine>
+    <Routine name="debrief_mes">
+      <RoutineSettingsComponent name="debrief_mes" plugin="None">
+        <Param val="none" valType="str" updates="None" name="backgroundFit" />
+        <Param val="" valType="str" updates="None" name="backgroundImg" />
+        <Param val="$[0,0,0]" valType="color" updates="None" name="color" />
+        <Param val="rgb" valType="str" updates="None" name="colorSpace" />
+        <Param val="" valType="str" updates="constant" name="desc" />
+        <Param val="False" valType="bool" updates="None" name="disabled" />
+        <Param val="" valType="code" updates="None" name="durationEstim" />
+        <Param val="False" valType="code" updates="None" name="forceNonSlip" />
+        <Param val="debrief_mes" valType="code" updates="None" name="name" />
+        <Param val="True" valType="bool" updates="None" name="saveStartStop" />
+        <Param val="" valType="code" updates="constant" name="skipIf" />
+        <Param val="duration (s)" valType="str" updates="None" name="stopType" />
+        <Param val="" valType="code" updates="constant" name="stopVal" />
+        <Param val="False" valType="bool" updates="None" name="useWindowParams" />
+      </RoutineSettingsComponent>
+      <KeyboardComponent name="key_resp_13" plugin="None">
+        <Param val="'space'" valType="list" updates="constant" name="allowedKeys" />
+        <Param val="" valType="str" updates="constant" name="correctAns" />
+        <Param val="False" valType="bool" updates="None" name="disabled" />
+        <Param val="True" valType="bool" updates="constant" name="discard previous" />
+        <Param val="" valType="code" updates="None" name="durationEstim" />
+        <Param val="True" valType="bool" updates="constant" name="forceEndRoutine" />
+        <Param val="key_resp_13" valType="code" updates="None" name="name" />
+        <Param val="press" valType="str" updates="constant" name="registerOn" />
+        <Param val="True" valType="bool" updates="None" name="saveStartStop" />
+        <Param val="" valType="code" updates="None" name="startEstim" />
+        <Param val="time (s)" valType="str" updates="None" name="startType" />
+        <Param val="0.0" valType="code" updates="None" name="startVal" />
+        <Param val="duration (s)" valType="str" updates="None" name="stopType" />
+        <Param val="" valType="code" updates="constant" name="stopVal" />
+        <Param val="last key" valType="str" updates="constant" name="store" />
+        <Param val="False" valType="bool" updates="constant" name="storeCorrect" />
+        <Param val="True" valType="bool" updates="constant" name="syncScreenRefresh" />
+      </KeyboardComponent>
+      <TextboxComponent name="textbox_11" plugin="None">
+        <Param val="center" valType="str" updates="constant" name="alignment" />
+        <Param val="center" valType="str" updates="constant" name="anchor" />
+        <Param val="True" valType="bool" updates="constant" name="autoLog" />
+        <Param val="False" valType="bool" updates="constant" name="bold" />
+        <Param val="None" valType="color" updates="constant" name="borderColor" />
+        <Param val="2" valType="num" updates="constant" name="borderWidth" />
+        <Param val="white" valType="color" updates="constant" name="color" />
+        <Param val="rgb" valType="str" updates="constant" name="colorSpace" />
+        <Param val="1" valType="num" updates="constant" name="contrast" />
+        <Param val="False" valType="bool" updates="None" name="disabled" />
+        <Param val="False" valType="code" updates="constant" name="draggable" />
+        <Param val="" valType="code" updates="None" name="durationEstim" />
+        <Param val="False" valType="bool" updates="constant" name="editable" />
+        <Param val="None" valType="color" updates="constant" name="fillColor" />
+        <Param val="False" valType="bool" updates="constant" name="flipHoriz" />
+        <Param val="False" valType="bool" updates="constant" name="flipVert" />
+        <Param val="Arial" valType="str" updates="constant" name="font" />
+        <Param val="md" valType="str" updates="None" name="formattingSyntax" />
+        <Param val="False" valType="bool" updates="constant" name="italic" />
+        <Param val="LTR" valType="str" updates="None" name="languageStyle" />
+        <Param val="0.04" valType="num" updates="constant" name="letterHeight" />
+        <Param val="1.0" valType="num" updates="constant" name="lineSpacing" />
+        <Param val="textbox_11" valType="code" updates="None" name="name" />
+        <Param val="" valType="num" updates="constant" name="opacity" />
+        <Param val="0" valType="num" updates="constant" name="ori" />
+        <Param val="visible" valType="str" updates="constant" name="overflow" />
+        <Param val="0" valType="num" updates="constant" name="padding" />
+        <Param val="Type here..." valType="str" updates="constant" name="placeholder" />
+        <Param val="(0, 0)" valType="list" updates="constant" name="pos" />
+        <Param val="True" valType="bool" updates="None" name="saveStartStop" />
+        <Param val="(1.2, 0.9)" valType="list" updates="constant" name="size" />
+        <Param val="" valType="list" updates="constant" name="speechPoint" />
+        <Param val="" valType="code" updates="None" name="startEstim" />
+        <Param val="time (s)" valType="str" updates="None" name="startType" />
+        <Param val="0.0" valType="code" updates="None" name="startVal" />
+        <Param val="duration (s)" valType="str" updates="None" name="stopType" />
+        <Param val="" valType="code" updates="constant" name="stopVal" />
+        <Param val="True" valType="bool" updates="None" name="syncScreenRefresh" />
+        <Param val="The true nature of this experiment was to gauge the effects that Cognates (words that are similar to ones in another language) can have with regards to confidence in understanding a foreign language.&amp;#10;&amp;#10;Thank you for your participation, press Space to end." valType="str" updates="constant" name="text" />
+        <Param val="from exp settings" valType="str" updates="None" name="units" />
+        <Param val="" valType="code" updates="None" name="validator" />
+      </TextboxComponent>
+      <CodeComponent name="code_2" plugin="None">
+        <Param val="" valType="extendedCode" updates="constant" name="Before Experiment" />
+        <Param val="" valType="extendedCode" updates="constant" name="Before JS Experiment" />
+        <Param val="" valType="extendedCode" updates="constant" name="Begin Experiment" />
+        <Param val="" valType="extendedCode" updates="constant" name="Begin JS Experiment" />
+        <Param val="" valType="extendedCode" updates="constant" name="Begin JS Routine" />
+        <Param val="" valType="extendedCode" updates="constant" name="Begin Routine" />
+        <Param val="JS" valType="str" updates="None" name="Code Type" />
+        <Param val="" valType="extendedCode" updates="constant" name="Each Frame" />
+        <Param val="" valType="extendedCode" updates="constant" name="Each JS Frame" />
+        <Param val="" valType="extendedCode" updates="constant" name="End Experiment" />
+        <Param val="" valType="extendedCode" updates="constant" name="End JS Experiment" />
+        <Param val="const dataJSON = JSON.stringify(psychoJS.experiment._trialsData);&amp;#10;fetch(&quot;https://pipe.jspsych.org/api/data/&quot;, {&amp;#10;    method: &quot;POST&quot;,&amp;#10;    headers: { &quot;Content-Type&quot;: &quot;application/json&quot;, Accept: &quot;*/*&quot; },&amp;#10;    body: JSON.stringify({&amp;#10;        experimentID: &quot;YOUR_ID&quot;,&amp;#10;        filename: expInfo[&quot;participant&quot;] + &quot;.json&quot;,&amp;#10;        data: dataJSON,&amp;#10;    }),&amp;#10;});" valType="extendedCode" updates="constant" name="End JS Routine" />
+        <Param val="" valType="extendedCode" updates="constant" name="End Routine" />
+        <Param val="True" valType="bool" updates="None" name="disabled" />
+        <Param val="code_2" valType="code" updates="None" name="name" />
+      </CodeComponent>
+    </Routine>
+    <Routine name="conmes2">
+      <RoutineSettingsComponent name="conmes2" plugin="None">
+        <Param val="none" valType="str" updates="None" name="backgroundFit" />
+        <Param val="" valType="str" updates="None" name="backgroundImg" />
+        <Param val="$[0,0,0]" valType="color" updates="None" name="color" />
+        <Param val="rgb" valType="str" updates="None" name="colorSpace" />
+        <Param val="" valType="str" updates="constant" name="desc" />
+        <Param val="False" valType="bool" updates="None" name="disabled" />
+        <Param val="" valType="code" updates="None" name="durationEstim" />
+        <Param val="False" valType="code" updates="None" name="forceNonSlip" />
+        <Param val="conmes2" valType="code" updates="None" name="name" />
+        <Param val="True" valType="bool" updates="None" name="saveStartStop" />
+        <Param val="" valType="code" updates="constant" name="skipIf" />
+        <Param val="duration (s)" valType="str" updates="None" name="stopType" />
+        <Param val="" valType="code" updates="constant" name="stopVal" />
+        <Param val="False" valType="bool" updates="None" name="useWindowParams" />
+      </RoutineSettingsComponent>
+      <KeyboardComponent name="key_resp_10" plugin="None">
+        <Param val="'space'" valType="list" updates="constant" name="allowedKeys" />
+        <Param val="" valType="str" updates="constant" name="correctAns" />
+        <Param val="False" valType="bool" updates="None" name="disabled" />
+        <Param val="True" valType="bool" updates="constant" name="discard previous" />
+        <Param val="" valType="code" updates="None" name="durationEstim" />
+        <Param val="True" valType="bool" updates="constant" name="forceEndRoutine" />
+        <Param val="key_resp_10" valType="code" updates="None" name="name" />
+        <Param val="press" valType="str" updates="constant" name="registerOn" />
+        <Param val="True" valType="bool" updates="None" name="saveStartStop" />
+        <Param val="" valType="code" updates="None" name="startEstim" />
+        <Param val="time (s)" valType="str" updates="None" name="startType" />
+        <Param val="0.0" valType="code" updates="None" name="startVal" />
+        <Param val="duration (s)" valType="str" updates="None" name="stopType" />
+        <Param val="" valType="code" updates="constant" name="stopVal" />
+        <Param val="last key" valType="str" updates="constant" name="store" />
+        <Param val="False" valType="bool" updates="constant" name="storeCorrect" />
+        <Param val="True" valType="bool" updates="constant" name="syncScreenRefresh" />
+      </KeyboardComponent>
+      <TextboxComponent name="textbox_8" plugin="None">
+        <Param val="center" valType="str" updates="constant" name="alignment" />
+        <Param val="center" valType="str" updates="constant" name="anchor" />
+        <Param val="True" valType="bool" updates="constant" name="autoLog" />
+        <Param val="False" valType="bool" updates="constant" name="bold" />
+        <Param val="None" valType="color" updates="constant" name="borderColor" />
+        <Param val="2" valType="num" updates="constant" name="borderWidth" />
+        <Param val="white" valType="color" updates="constant" name="color" />
+        <Param val="rgb" valType="str" updates="constant" name="colorSpace" />
+        <Param val="1" valType="num" updates="constant" name="contrast" />
+        <Param val="False" valType="bool" updates="None" name="disabled" />
+        <Param val="False" valType="code" updates="constant" name="draggable" />
+        <Param val="" valType="code" updates="None" name="durationEstim" />
+        <Param val="False" valType="bool" updates="constant" name="editable" />
+        <Param val="None" valType="color" updates="constant" name="fillColor" />
+        <Param val="False" valType="bool" updates="constant" name="flipHoriz" />
+        <Param val="False" valType="bool" updates="constant" name="flipVert" />
+        <Param val="Arial" valType="str" updates="constant" name="font" />
+        <Param val="md" valType="str" updates="None" name="formattingSyntax" />
+        <Param val="False" valType="bool" updates="constant" name="italic" />
+        <Param val="LTR" valType="str" updates="None" name="languageStyle" />
+        <Param val="0.04" valType="num" updates="constant" name="letterHeight" />
+        <Param val="1.0" valType="num" updates="constant" name="lineSpacing" />
+        <Param val="textbox_8" valType="code" updates="None" name="name" />
+        <Param val="" valType="num" updates="constant" name="opacity" />
+        <Param val="0" valType="num" updates="constant" name="ori" />
+        <Param val="visible" valType="str" updates="constant" name="overflow" />
+        <Param val="0" valType="num" updates="constant" name="padding" />
+        <Param val="Type here..." valType="str" updates="constant" name="placeholder" />
+        <Param val="(0, 0)" valType="list" updates="constant" name="pos" />
+        <Param val="True" valType="bool" updates="None" name="saveStartStop" />
+        <Param val="(1.2, 0.9)" valType="list" updates="constant" name="size" />
+        <Param val="" valType="list" updates="constant" name="speechPoint" />
+        <Param val="" valType="code" updates="None" name="startEstim" />
+        <Param val="time (s)" valType="str" updates="None" name="startType" />
+        <Param val="0.0" valType="code" updates="None" name="startVal" />
+        <Param val="duration (s)" valType="str" updates="None" name="stopType" />
+        <Param val="" valType="code" updates="constant" name="stopVal" />
+        <Param val="True" valType="bool" updates="None" name="syncScreenRefresh" />
+        <Param val="I am studying confidence with regards to understanding foriegn languages. If you decide to participate, you will be asked to rate your own confidence, as well as guess what something might say in Italian. &amp;#10;&amp;#10;Press space to read further from here on out." valType="str" updates="constant" name="text" />
+        <Param val="from exp settings" valType="str" updates="None" name="units" />
+        <Param val="" valType="code" updates="None" name="validator" />
+      </TextboxComponent>
+    </Routine>
+    <Routine name="conmes3">
+      <RoutineSettingsComponent name="conmes3" plugin="None">
+        <Param val="none" valType="str" updates="None" name="backgroundFit" />
+        <Param val="" valType="str" updates="None" name="backgroundImg" />
+        <Param val="$[0,0,0]" valType="color" updates="None" name="color" />
+        <Param val="rgb" valType="str" updates="None" name="colorSpace" />
+        <Param val="" valType="str" updates="constant" name="desc" />
+        <Param val="False" valType="bool" updates="None" name="disabled" />
+        <Param val="" valType="code" updates="None" name="durationEstim" />
+        <Param val="False" valType="code" updates="None" name="forceNonSlip" />
+        <Param val="conmes3" valType="code" updates="None" name="name" />
+        <Param val="True" valType="bool" updates="None" name="saveStartStop" />
+        <Param val="" valType="code" updates="constant" name="skipIf" />
+        <Param val="duration (s)" valType="str" updates="None" name="stopType" />
+        <Param val="" valType="code" updates="constant" name="stopVal" />
+        <Param val="False" valType="bool" updates="None" name="useWindowParams" />
+      </RoutineSettingsComponent>
+      <TextboxComponent name="textbox_9" plugin="None">
+        <Param val="center" valType="str" updates="constant" name="alignment" />
+        <Param val="center" valType="str" updates="constant" name="anchor" />
+        <Param val="True" valType="bool" updates="constant" name="autoLog" />
+        <Param val="False" valType="bool" updates="constant" name="bold" />
+        <Param val="None" valType="color" updates="constant" name="borderColor" />
+        <Param val="2" valType="num" updates="constant" name="borderWidth" />
+        <Param val="white" valType="color" updates="constant" name="color" />
+        <Param val="rgb" valType="str" updates="constant" name="colorSpace" />
+        <Param val="1" valType="num" updates="constant" name="contrast" />
+        <Param val="False" valType="bool" updates="None" name="disabled" />
+        <Param val="False" valType="code" updates="constant" name="draggable" />
+        <Param val="" valType="code" updates="None" name="durationEstim" />
+        <Param val="False" valType="bool" updates="constant" name="editable" />
+        <Param val="None" valType="color" updates="constant" name="fillColor" />
+        <Param val="False" valType="bool" updates="constant" name="flipHoriz" />
+        <Param val="False" valType="bool" updates="constant" name="flipVert" />
+        <Param val="Arial" valType="str" updates="constant" name="font" />
+        <Param val="md" valType="str" updates="None" name="formattingSyntax" />
+        <Param val="False" valType="bool" updates="constant" name="italic" />
+        <Param val="LTR" valType="str" updates="None" name="languageStyle" />
+        <Param val="0.04" valType="num" updates="constant" name="letterHeight" />
+        <Param val="1.0" valType="num" updates="constant" name="lineSpacing" />
+        <Param val="textbox_9" valType="code" updates="None" name="name" />
+        <Param val="" valType="num" updates="constant" name="opacity" />
+        <Param val="0" valType="num" updates="constant" name="ori" />
+        <Param val="visible" valType="str" updates="constant" name="overflow" />
+        <Param val="0" valType="num" updates="constant" name="padding" />
+        <Param val="Type here..." valType="str" updates="constant" name="placeholder" />
+        <Param val="(0, 0)" valType="list" updates="constant" name="pos" />
+        <Param val="True" valType="bool" updates="None" name="saveStartStop" />
+        <Param val="(1.2, 0.9)" valType="list" updates="constant" name="size" />
+        <Param val="" valType="list" updates="constant" name="speechPoint" />
+        <Param val="" valType="code" updates="None" name="startEstim" />
+        <Param val="time (s)" valType="str" updates="None" name="startType" />
+        <Param val="0.0" valType="code" updates="None" name="startVal" />
+        <Param val="duration (s)" valType="str" updates="None" name="stopType" />
+        <Param val="" valType="code" updates="constant" name="stopVal" />
+        <Param val="True" valType="bool" updates="None" name="syncScreenRefresh" />
+        <Param val="Although we have described the general nature of the tasks that you will be asked to perform during this study, the full intent and purpose of the study cannot be explained because doing so would bias the results. Participation is anonymous, and no one will be able to link your responses back to you." valType="str" updates="constant" name="text" />
+        <Param val="from exp settings" valType="str" updates="None" name="units" />
+        <Param val="" valType="code" updates="None" name="validator" />
+      </TextboxComponent>
+      <KeyboardComponent name="key_resp_11" plugin="None">
+        <Param val="'space'" valType="list" updates="constant" name="allowedKeys" />
+        <Param val="" valType="str" updates="constant" name="correctAns" />
+        <Param val="False" valType="bool" updates="None" name="disabled" />
+        <Param val="True" valType="bool" updates="constant" name="discard previous" />
+        <Param val="" valType="code" updates="None" name="durationEstim" />
+        <Param val="True" valType="bool" updates="constant" name="forceEndRoutine" />
+        <Param val="key_resp_11" valType="code" updates="None" name="name" />
+        <Param val="press" valType="str" updates="constant" name="registerOn" />
+        <Param val="True" valType="bool" updates="None" name="saveStartStop" />
+        <Param val="" valType="code" updates="None" name="startEstim" />
+        <Param val="time (s)" valType="str" updates="None" name="startType" />
+        <Param val="0.0" valType="code" updates="None" name="startVal" />
+        <Param val="duration (s)" valType="str" updates="None" name="stopType" />
+        <Param val="" valType="code" updates="constant" name="stopVal" />
+        <Param val="last key" valType="str" updates="constant" name="store" />
+        <Param val="False" valType="bool" updates="constant" name="storeCorrect" />
+        <Param val="True" valType="bool" updates="constant" name="syncScreenRefresh" />
+      </KeyboardComponent>
+    </Routine>
+    <Routine name="conmes4">
+      <RoutineSettingsComponent name="conmes4" plugin="None">
+        <Param val="none" valType="str" updates="None" name="backgroundFit" />
+        <Param val="" valType="str" updates="None" name="backgroundImg" />
+        <Param val="$[0,0,0]" valType="color" updates="None" name="color" />
+        <Param val="rgb" valType="str" updates="None" name="colorSpace" />
+        <Param val="" valType="str" updates="constant" name="desc" />
+        <Param val="False" valType="bool" updates="None" name="disabled" />
+        <Param val="" valType="code" updates="None" name="durationEstim" />
+        <Param val="False" valType="code" updates="None" name="forceNonSlip" />
+        <Param val="conmes4" valType="code" updates="None" name="name" />
+        <Param val="True" valType="bool" updates="None" name="saveStartStop" />
+        <Param val="" valType="code" updates="constant" name="skipIf" />
+        <Param val="duration (s)" valType="str" updates="None" name="stopType" />
+        <Param val="" valType="code" updates="constant" name="stopVal" />
+        <Param val="False" valType="bool" updates="None" name="useWindowParams" />
+      </RoutineSettingsComponent>
+      <KeyboardComponent name="key_resp_12" plugin="None">
+        <Param val="'space'" valType="list" updates="constant" name="allowedKeys" />
+        <Param val="" valType="str" updates="constant" name="correctAns" />
+        <Param val="False" valType="bool" updates="None" name="disabled" />
+        <Param val="True" valType="bool" updates="constant" name="discard previous" />
+        <Param val="" valType="code" updates="None" name="durationEstim" />
+        <Param val="True" valType="bool" updates="constant" name="forceEndRoutine" />
+        <Param val="key_resp_12" valType="code" updates="None" name="name" />
+        <Param val="press" valType="str" updates="constant" name="registerOn" />
+        <Param val="True" valType="bool" updates="None" name="saveStartStop" />
+        <Param val="" valType="code" updates="None" name="startEstim" />
+        <Param val="time (s)" valType="str" updates="None" name="startType" />
+        <Param val="0.0" valType="code" updates="None" name="startVal" />
+        <Param val="duration (s)" valType="str" updates="None" name="stopType" />
+        <Param val="" valType="code" updates="constant" name="stopVal" />
+        <Param val="last key" valType="str" updates="constant" name="store" />
+        <Param val="False" valType="bool" updates="constant" name="storeCorrect" />
+        <Param val="True" valType="bool" updates="constant" name="syncScreenRefresh" />
+      </KeyboardComponent>
+      <TextboxComponent name="textbox_10" plugin="None">
+        <Param val="center" valType="str" updates="constant" name="alignment" />
+        <Param val="center" valType="str" updates="constant" name="anchor" />
+        <Param val="True" valType="bool" updates="constant" name="autoLog" />
+        <Param val="False" valType="bool" updates="constant" name="bold" />
+        <Param val="None" valType="color" updates="constant" name="borderColor" />
+        <Param val="2" valType="num" updates="constant" name="borderWidth" />
+        <Param val="white" valType="color" updates="constant" name="color" />
+        <Param val="rgb" valType="str" updates="constant" name="colorSpace" />
+        <Param val="1" valType="num" updates="constant" name="contrast" />
+        <Param val="False" valType="bool" updates="None" name="disabled" />
+        <Param val="False" valType="code" updates="constant" name="draggable" />
+        <Param val="" valType="code" updates="None" name="durationEstim" />
+        <Param val="False" valType="bool" updates="constant" name="editable" />
+        <Param val="None" valType="color" updates="constant" name="fillColor" />
+        <Param val="False" valType="bool" updates="constant" name="flipHoriz" />
+        <Param val="False" valType="bool" updates="constant" name="flipVert" />
+        <Param val="Arial" valType="str" updates="constant" name="font" />
+        <Param val="md" valType="str" updates="None" name="formattingSyntax" />
+        <Param val="False" valType="bool" updates="constant" name="italic" />
+        <Param val="LTR" valType="str" updates="None" name="languageStyle" />
+        <Param val="0.04" valType="num" updates="constant" name="letterHeight" />
+        <Param val="1.0" valType="num" updates="constant" name="lineSpacing" />
+        <Param val="textbox_10" valType="code" updates="None" name="name" />
+        <Param val="" valType="num" updates="constant" name="opacity" />
+        <Param val="0" valType="num" updates="constant" name="ori" />
+        <Param val="visible" valType="str" updates="constant" name="overflow" />
+        <Param val="0" valType="num" updates="constant" name="padding" />
+        <Param val="Type here..." valType="str" updates="constant" name="placeholder" />
+        <Param val="(0, 0)" valType="list" updates="constant" name="pos" />
+        <Param val="True" valType="bool" updates="None" name="saveStartStop" />
+        <Param val="(1.2, 0.9)" valType="list" updates="constant" name="size" />
+        <Param val="" valType="list" updates="constant" name="speechPoint" />
+        <Param val="" valType="code" updates="None" name="startEstim" />
+        <Param val="time (s)" valType="str" updates="None" name="startType" />
+        <Param val="0.0" valType="code" updates="None" name="startVal" />
+        <Param val="duration (s)" valType="str" updates="None" name="stopType" />
+        <Param val="" valType="code" updates="constant" name="stopVal" />
+        <Param val="True" valType="bool" updates="None" name="syncScreenRefresh" />
+        <Param val="I am happy to answer any questions you have about the study. You may contact me at (Lehnhara@email.sc.edu) or my faculty advisor, Professor Warren at (KWarren@email.sc.edu).&amp;#10;&amp;#10;Thank you for your consideration, press space to continue." valType="str" updates="constant" name="text" />
+        <Param val="from exp settings" valType="str" updates="None" name="units" />
+        <Param val="" valType="code" updates="None" name="validator" />
+      </TextboxComponent>
+    </Routine>
+  </Routines>
+  <Flow>
+    <Routine name="welcome" />
+    <Routine name="consent_mes" />
+    <Routine name="conmes2" />
+    <Routine name="conmes3" />
+    <Routine name="conmes4" />
+    <Routine name="prac_mes" />
+    <Routine name="conf_test" />
+    <Routine name="score_test" />
+    <Routine name="trials_start" />
+    <LoopInitiator loopType="TrialHandler" name="trials">
+      <Param name="Selected rows" updates="None" val="" valType="str" />
+      <Param name="conditions" updates="None" val="[{'word': 'camera', 'cog_type': 'fake', 'sent': 'La camera resta chiusa fino a sera.', 'zipf': 4.558, 'sent_len': 7, 'tran': 'room', 'tran_snl': 6, 'corr_ans': 'The room remains closed until evening.', 'sen1': '1. The door stays locked while the owners are away.', 'sen2': '2. The guest sleeps in the spare bed tonight.', 'sen3': '3. The shutters remain shut through the storm.', 'sen4': '4. The room remains closed until evening.', 'corr_ans_num': 4}, {'word': 'informazione', 'cog_type': 'near', 'sent': &quot;L'informazione giunse tardi alle orecchie del re.&quot;, 'zipf': 5.173, 'sent_len': 7, 'tran': 'information', 'tran_snl': 7, 'corr_ans': &quot;The information reached the king's ears late.&quot;, 'sen1': '1. The king heard a whisper from the guard.', 'sen2': &quot;2. The information reached the king's ears late.&quot;, 'sen3': '3. The queen learned of the plot from her maid.', 'sen4': '4. The messenger brought word of the lost ship.', 'corr_ans_num': 2}, {'word': 'cerbiatto', 'cog_type': 'non', 'sent': 'Il cerbiatto riposa accanto alla madre nel bosco.', 'zipf': 2.356, 'sent_len': 8, 'tran': 'fawn', 'tran_snl': 9, 'corr_ans': 'The fawn rests beside its mother in the woods.', 'sen1': '1. The fawn rests beside its mother in the woods.', 'sen2': '2. The lamb rests beside its mother in the field.', 'sen3': '3. The bear cub stays close to its dam in the den.', 'sen4': '4. The young deer follows its dam through the trees.', 'corr_ans_num': 1}, {'word': 'video', 'cog_type': 'perfect', 'sent': 'Guardo il video mentre il cane dorme.', 'zipf': 4.661, 'sent_len': 7, 'tran': 'video', 'tran_snl': 8, 'corr_ans': 'I watch the video while the dog sleeps.', 'sen1': '1. She folds the clothes as the cat stretches.', 'sen2': '2. I draw a horse while my sister knits.', 'sen3': '3. I watch the video while the dog sleeps.', 'sen4': '4. We bake a pie while the baby naps.', 'corr_ans_num': 3}, {'word': 'nazione', 'cog_type': 'near', 'sent': 'La nazione scelse un nuovo capo ieri.', 'zipf': 4.354, 'sent_len': 7, 'tran': 'nation', 'tran_snl': 7, 'corr_ans': 'The nation chose a new leader yesterday.', 'sen1': '1. The people drove the cruel ruler from his seat.', 'sen2': '2. The queen gave a crown to her son.', 'sen3': '3. The nation chose a new leader yesterday.', 'sen4': '4. The king sent guards to the far border.', 'corr_ans_num': 3}, {'word': 'ghianda', 'cog_type': 'non', 'sent': 'Una ghianda giace sotto la grande quercia.', 'zipf': 2.401, 'sent_len': 7, 'tran': 'acorn', 'tran_snl': 8, 'corr_ans': 'An acorn lies beneath the large oak tree.', 'sen1': '1. An acorn lies beneath the large oak tree.', 'sen2': '2. A chestnut lies beneath the tall pine.', 'sen3': '3. A nut rests beside the mossy stump.', 'sen4': '4. The squirrel buries a seed near the fence.', 'corr_ans_num': 1}, {'word': 'firma', 'cog_type': 'fake', 'sent': 'La firma sta in fondo al foglio.', 'zipf': 4.684, 'sent_len': 7, 'tran': 'signature', 'tran_snl': 9, 'corr_ans': 'The signature is at the bottom of the sheet.', 'sen1': '1. The boy writes his name on the back of the book.', 'sen2': '2. The signature is at the bottom of the sheet.', 'sen3': '3. The girl leaves her mark in the wet sand.', 'sen4': '4. My father marks the page with a red line.', 'corr_ans_num': 2}, {'word': 'sport', 'cog_type': 'perfect', 'sent': 'Lo sport piace ai ragazzi del paese.', 'zipf': 4.77, 'sent_len': 7, 'tran': 'sport', 'tran_snl': 7, 'corr_ans': 'The boys in the village enjoy sports.', 'sen1': '1. The children kick a ball across the yard.', 'sen2': '2. The young men race each other up the hill.', 'sen3': '3. The boys in the village enjoy sports.', 'sen4': '4. The boys swim in the lake after school.', 'corr_ans_num': 3}, {'word': 'ciottolo', 'cog_type': 'non', 'sent': 'Un ciottolo rotola giù lungo il sentiero.', 'zipf': 2.155, 'sent_len': 7, 'tran': 'pebble', 'tran_snl': 7, 'corr_ans': 'A pebble rolls down along the path.', 'sen1': '1. The cart rolls down the slope toward the barn.', 'sen2': '2. A pebble rolls down along the path.', 'sen3': '3. A ball bounces along the dusty lane.', 'sen4': '4. A stone tumbles off the bank into the stream.', 'corr_ans_num': 2}, {'word': 'hotel', 'cog_type': 'perfect', 'sent': &quot;L'hotel sorge presso il vecchio ponte.&quot;, 'zipf': 4.368, 'sent_len': 6, 'tran': 'hotel', 'tran_snl': 7, 'corr_ans': 'The hotel stands near the old bridge.', 'sen1': '1. The guests sleep in a tent near the lake.', 'sen2': '2. The hotel stands near the old bridge.', 'sen3': '3. The old mill stands near a stream.', 'sen4': '4. A family builds a hut beside the river.', 'corr_ans_num': 2}, {'word': 'animale', 'cog_type': 'near', 'sent': &quot;L'animale dorme sotto il tavolo ogni sera.&quot;, 'zipf': 4.309, 'sent_len': 7, 'tran': 'animal', 'tran_snl': 8, 'corr_ans': 'The animal sleeps under the table every evening.', 'sen1': '1. The fox hides beneath a fallen log at dawn.', 'sen2': '2. The animal sleeps under the table every evening.', 'sen3': '3. The owl rests in a tree through the day.', 'sen4': '4. A rabbit feeds on grass near the fence.', 'corr_ans_num': 2}, {'word': 'cantina', 'cog_type': 'fake', 'sent': 'La cantina nasconde botti dietro una porta.', 'zipf': 3.796, 'sent_len': 7, 'tran': 'cellar', 'tran_snl': 7, 'corr_ans': 'The cellar hides barrels behind a door.', 'sen1': '1. The old man keeps firewood behind the shed.', 'sen2': '2. The cellar hides barrels behind a door.', 'sen3': '3. The farmer stores apples in a cool pit.', 'sen4': '4. The wine rests in clay jars beneath the stairs.', 'corr_ans_num': 2}, {'word': 'radio', 'cog_type': 'perfect', 'sent': 'La radio suona piano mentre fuori piove forte.', 'zipf': 4.55, 'sent_len': 8, 'tran': 'radio', 'tran_snl': 9, 'corr_ans': 'The radio plays softly while it rains hard outside.', 'sen1': '1. Thunder rumbles while the leaves shake.', 'sen2': '2. The radio plays softly while it rains hard outside.', 'sen3': '3. My mother hums as she washes the cups.', 'sen4': '4. A bird sings while the wind blows through the trees.', 'corr_ans_num': 2}, {'word': 'educazione', 'cog_type': 'near', 'sent': &quot;L'educazione comincia tra le mura domestiche.&quot;, 'zipf': 4.793, 'sent_len': 6, 'tran': 'education', 'tran_snl': 8, 'corr_ans': 'Education begins within the walls of the home.', 'sen1': '1. The boy learns to swim at the lake.', 'sen2': '2. Education begins within the walls of the home.', 'sen3': '3. The children learn to tie their shoes at home.', 'sen4': '4. The young girl learns to sew from her aunt.', 'corr_ans_num': 2}, {'word': 'tana', 'cog_type': 'non', 'sent': 'La tana resta nascosta sotto le radici.', 'zipf': 3.266, 'sent_len': 7, 'tran': 'burrow', 'tran_snl': 7, 'corr_ans': 'The burrow remains hidden beneath the roots.', 'sen1': '1. The fox makes its home beneath the rocks.', 'sen2': '2. The burrow remains hidden beneath the roots.', 'sen3': '3. The badger sleeps in a den under the hill.', 'sen4': '4. A rabbit hides in a hollow log.', 'corr_ans_num': 2}, {'word': 'libreria', 'cog_type': 'fake', 'sent': 'La libreria apre presto ogni mattina.', 'zipf': 4.073, 'sent_len': 6, 'tran': 'bookcase', 'tran_snl': 6, 'corr_ans': 'The bookstore opens early every morning.', 'sen1': '1. The baker rises before the sun comes up.', 'sen2': '2. The owner puts new goods on the shelves.', 'sen3': '3. The bookstore opens early every morning.', 'sen4': '4. The shopkeeper sells fresh bread each morning.', 'corr_ans_num': 3}, {'word': 'cultura', 'cog_type': 'near', 'sent': 'La cultura cresce quando leggi ogni sera.', 'zipf': 5.228, 'sent_len': 7, 'tran': 'culture', 'tran_snl': 7, 'corr_ans': 'Culture grows when you read every evening.', 'sen1': '1. People share old tales around the fire.', 'sen2': '2. Grandparents teach the young how to make bread.', 'sen3': '3. The villagers pass down songs from long ago.', 'sen4': '4. Culture grows when you read every evening.', 'corr_ans_num': 4}, {'word': 'pozzanghera', 'cog_type': 'non', 'sent': 'La pozzanghera copre metà del sentiero fangoso.', 'zipf': 2.551, 'sent_len': 7, 'tran': 'puddle', 'tran_snl': 8, 'corr_ans': 'The puddle covers half of the muddy path.', 'sen1': '1. The puddle covers half of the muddy path.', 'sen2': '2. Water runs across the yard after heavy rain.', 'sen3': '3. The stream floods the lower part of the lane.', 'sen4': '4. Mud covers the path after the storm.', 'corr_ans_num': 1}, {'word': 'confetti', 'cog_type': 'fake', 'sent': 'I confetti dolci riempiono una ciotola sul tavolo.', 'zipf': 2.577, 'sent_len': 8, 'tran': 'Almonds', 'tran_snl': 10, 'corr_ans': 'The sweet sugared almonds fill a bowl on the table.', 'sen1': '1. My aunt bakes sweet buns for the feast.', 'sen2': '2. The child eats honey from a small dish.', 'sen3': '3. The cook puts ripe plums in a bowl.', 'sen4': '4. The sweet sugared almonds fill a bowl on the table.', 'corr_ans_num': 4}, {'word': 'internet', 'cog_type': 'perfect', 'sent': 'Internet manca qui quando piove forte.', 'zipf': 4.743, 'sent_len': 6, 'tran': 'internet', 'tran_snl': 8, 'corr_ans': 'Internet is unavailable here when it rains hard.', 'sen1': '1. Thick fog rolls over the hills.', 'sen2': '2. The creek dries up during a long drought.', 'sen3': '3. Internet is unavailable here when it rains hard.', 'sen4': '4. Rain fills the ditch beside the road.', 'corr_ans_num': 3}, {'word': 'soglia', 'cog_type': 'non', 'sent': 'La soglia separa il cortile dalla vecchia casa.', 'zipf': 4.325, 'sent_len': 8, 'tran': 'threshold', 'tran_snl': 9, 'corr_ans': 'The threshold separates the courtyard from the old house.', 'sen1': '1. A low wall runs beside the garden.', 'sen2': '2. The gate marks the edge of the yard.', 'sen3': '3. The fence keeps the sheep from the road.', 'sen4': '4. The threshold separates the courtyard from the old house.', 'corr_ans_num': 4}, {'word': 'robot', 'cog_type': 'perfect', 'sent': 'Il robot cammina da solo nella stanza buia.', 'zipf': 3.886, 'sent_len': 8, 'tran': 'robot', 'tran_snl': 8, 'corr_ans': 'The robot walks alone in the dark room.', 'sen1': '1. The robot walks alone in the dark room.', 'sen2': '2. The boy runs through the woods at dusk.', 'sen3': '3. A small dog curls up by the fire.', 'sen4': '4. The cat creeps beneath the bed in fear.', 'corr_ans_num': 1}, {'word': 'differenza', 'cog_type': 'near', 'sent': 'La differenza salta agli occhi anche da lontano.', 'zipf': 4.906, 'sent_len': 8, 'tran': 'different', 'tran_snl': 8, 'corr_ans': 'The difference is obvious even from far away.', 'sen1': '1. The two roads split near the old oak.', 'sen2': '2. A tall wall blocks the view from here.', 'sen3': '3. The difference is obvious even from far away.', 'sen4': '4. The red roof can be seen from the hill.', 'corr_ans_num': 3}, {'word': 'preservativo', 'cog_type': 'fake', 'sent': 'Il preservativo resta chiuso nella sua busta.', 'zipf': 3.116, 'sent_len': 7, 'tran': 'condom', 'tran_snl': 7, 'corr_ans': 'The condom remains sealed in its wrapper.', 'sen1': '1. The boy keeps his raincoat in a cloth sack.', 'sen2': '2. My sister folds a scarf and puts it away.', 'sen3': '3. The condom remains sealed in its wrapper.', 'sen4': '4. The shopkeeper locks the goods in a chest.', 'corr_ans_num': 3}, {'word': 'computer', 'cog_type': 'perfect', 'sent': 'Il computer resta spento sotto il tavolo.', 'zipf': 4.883, 'sent_len': 7, 'tran': 'computer', 'tran_snl': 7, 'corr_ans': 'The computer stays off under the table.', 'sen1': '1. The lamp shines above the desk.', 'sen2': '2. The computer stays off under the table.', 'sen3': '3. My father fixes a chair in the shed.', 'sen4': '4. The clock sits beside the bed.', 'corr_ans_num': 2}, {'word': 'ospedale', 'cog_type': 'near', 'sent': &quot;L'ospedale sorge oltre il ponte di pietra.&quot;, 'zipf': 4.588, 'sent_len': 7, 'tran': 'hospital', 'tran_snl': 7, 'corr_ans': 'The hospital stands beyond the stone bridge.', 'sen1': '1. The sick child rests in bed with a fever.', 'sen2': &quot;2. A doctor checks the boy's pulse each morning.&quot;, 'sen3': '3. The nurse brings clean sheets to the ward.', 'sen4': '4. The hospital stands beyond the stone bridge.', 'corr_ans_num': 4}, {'word': 'spina', 'cog_type': 'non', 'sent': 'Una spina punge chi sfiora quel ramo.', 'zipf': 3.641, 'sent_len': 7, 'tran': 'thorn', 'tran_snl': 8, 'corr_ans': 'A thorn pricks anyone who brushes that branch.', 'sen1': '1. A nettle stings anyone who grabs its stem.', 'sen2': '2. The bee nips at a hand near the hive.', 'sen3': '3. A thorn pricks anyone who brushes that branch.', 'sen4': '4. A sharp twig scratches the child as he walks by.', 'corr_ans_num': 3}, {'word': 'fattoria', 'cog_type': 'fake', 'sent': 'La fattoria ospita galline, capre e due asini.', 'zipf': 3.597, 'sent_len': 8, 'tran': 'farm', 'tran_snl': 8, 'corr_ans': 'The farm houses chickens, goats, and two donkeys.', 'sen1': '1. The farmer milks the cows before sunrise.', 'sen2': '2. The goat feeds her young beside the fence.', 'sen3': '3. The farm houses chickens, goats, and two donkeys.', 'sen4': '4. The hens lay eggs in the straw.', 'corr_ans_num': 3}, {'word': 'musica', 'cog_type': 'near', 'sent': 'La musica giunge lieve da quella stanza.', 'zipf': 5.14, 'sent_len': 7, 'tran': 'music', 'tran_snl': 7, 'corr_ans': 'The music comes softly from that room.', 'sen1': '1. The music comes softly from that room.', 'sen2': '2. The singer hums a tune by the fire.', 'sen3': '3. A flute plays a soft tune near the window.', 'sen4': '4. A drum beats loudly in the next room.', 'corr_ans_num': 1}, {'word': 'film', 'cog_type': 'perfect', 'sent': 'Il film finisce quando tutti lasciano la sala.', 'zipf': 5.359, 'sent_len': 9, 'tran': 'film', 'tran_snl': 8, 'corr_ans': 'The film ends when everyone leaves the room.', 'sen1': '1. The crowd cheers before the match begins.', 'sen2': '2. The actors bow after the play ends.', 'sen3': '3. The film ends when everyone leaves the room.', 'sen4': '4. A woman reads a book by the window.', 'corr_ans_num': 3}, {'word': 'muso', 'cog_type': 'non', 'sent': 'Il muso del cane spunta dalla siepe.', 'zipf': 3.522, 'sent_len': 7, 'tran': 'muzzle', 'tran_snl': 8, 'corr_ans': &quot;The dog's muzzle pokes out from the hedge.&quot;, 'sen1': &quot;1. The dog's muzzle pokes out from the hedge.&quot;, 'sen2': &quot;2. A rabbit's ears stick up above the tall grass.&quot;, 'sen3': '3. The fox pokes its head out from the brush.', 'sen4': &quot;4. The dog's nose peeks through a gap in the fence.&quot;, 'corr_ans_num': 1}, {'word': 'parenti', 'cog_type': 'fake', 'sent': 'I parenti giungono qui dopo il tramonto.', 'zipf': 4.286, 'sent_len': 7, 'tran': 'relatives', 'tran_snl': 6, 'corr_ans': 'The relatives arrive here after sunset.', 'sen1': '1. The relatives arrive here after sunset.', 'sen2': '2. My aunt comes home when the sun sets.', 'sen3': '3. The old friends meet by the gate at dusk.', 'sen4': '4. The cousins visit us each Sunday.', 'corr_ans_num': 1}, {'word': 'universita', 'cog_type': 'near', 'sent': &quot;L'università chiude presto durante le feste estive.&quot;, 'zipf': 4.843, 'sent_len': 7, 'tran': 'university', 'tran_snl': 7, 'corr_ans': 'The university closes early during summer holidays.', 'sen1': '1. The shops open late on Sundays.', 'sen2': '2. The university closes early during summer holidays.', 'sen3': '3. The school shuts its doors during the winter break.', 'sen4': '4. The pupils leave the grounds when the bell rings.', 'corr_ans_num': 2}, {'word': 'magazzino', 'cog_type': 'fake', 'sent': 'Il magazzino custodisce sacchi sotto il tetto.', 'zipf': 3.851, 'sent_len': 7, 'tran': 'Warehouse', 'tran_snl': 7, 'corr_ans': 'The warehouse keeps sacks beneath the roof.', 'sen1': '1. The sacks lie beside the cart in the barn.', 'sen2': '2. The warehouse keeps sacks beneath the roof.', 'sen3': '3. The farmer stacks hay under the rafters.', 'sen4': '4. The tools hang from hooks on the wall.', 'corr_ans_num': 2}, {'word': 'scoiattolo', 'cog_type': 'non', 'sent': 'Lo scoiattolo salta tra i rami ogni mattina.', 'zipf': 2.746, 'sent_len': 8, 'tran': 'squirrel', 'tran_snl': 8, 'corr_ans': 'The squirrel jumps among the branches every morning.', 'sen1': '1. The rabbit darts between the tree trunks.', 'sen2': '2. The fox leaps over a fallen log.', 'sen3': '3. The squirrel jumps among the branches every morning.', 'sen4': '4. The cat climbs up the fence at dawn.', 'corr_ans_num': 3}, {'word': 'taxi', 'cog_type': 'perfect', 'sent': 'Il taxi passa davanti alla mia casa.', 'zipf': 3.89, 'sent_len': 7, 'tran': 'taxi', 'tran_snl': 8, 'corr_ans': 'The taxi passes in front of my house.', 'sen1': '1. A horse walks past the front porch.', 'sen2': '2. The taxi passes in front of my house.', 'sen3': '3. A yellow bus stops beside the school.', 'sen4': '4. My uncle parks his car by the gate.', 'corr_ans_num': 2}, {'word': 'alveare', 'cog_type': 'non', 'sent': &quot;L'alveare pende alto sopra il prato.&quot;, 'zipf': 3.002, 'sent_len': 6, 'tran': 'hive', 'tran_snl': 7, 'corr_ans': 'The beehive hangs high above the meadow.', 'sen1': &quot;1. The bird's nest rests in the fork of a tree.&quot;, 'sen2': '2. The nest hangs from a high tree limb.', 'sen3': '3. The beehive hangs high above the meadow.', 'sen4': '4. A bunch of grapes grows above the garden wall.', 'corr_ans_num': 3}, {'word': 'famiglia', 'cog_type': 'near', 'sent': 'La famiglia cena insieme dopo il tramonto.', 'zipf': 5.205, 'sent_len': 7, 'tran': 'family', 'tran_snl': 7, 'corr_ans': 'The family eats dinner together after sunset.', 'sen1': '1. The parents tuck the children into bed.', 'sen2': '2. The whole household gathers by the hearth on cold nights.', 'sen3': '3. The cousins play cards after the meal.', 'sen4': '4. The family eats dinner together after sunset.', 'corr_ans_num': 4}, {'word': 'fabbrica', 'cog_type': 'fake', 'sent': 'La fabbrica sorge oltre quel campo verde.', 'zipf': 4.218, 'sent_len': 7, 'tran': 'factory', 'tran_snl': 7, 'corr_ans': 'The factory stands beyond that green field.', 'sen1': '1. The sheep graze on the hill near the road.', 'sen2': '2. The factory stands beyond that green field.', 'sen3': '3. The farmer plants corn beyond the stone wall.', 'sen4': '4. A stream winds past the tall pine trees.', 'corr_ans_num': 2}, {'word': 'tennis', 'cog_type': 'perfect', 'sent': 'Il tennis piace a mio fratello ogni estate.', 'zipf': 3.802, 'sent_len': 8, 'tran': 'tennis', 'tran_snl': 6, 'corr_ans': 'My brother enjoys tennis every summer.', 'sen1': '1. My cousin rides a horse every spring.', 'sen2': '2. My brother enjoys tennis every summer.', 'sen3': '3. My brother fishes by the lake each weekend.', 'sen4': '4. My sister swims in the sea each July.', 'corr_ans_num': 2}, {'word': 'attenzione', 'cog_type': 'near', 'sent': &quot;L'attenzione svanisce quando cala la sera.&quot;, 'zipf': 5.202, 'sent_len': 6, 'tran': 'attention', 'tran_snl': 5, 'corr_ans': 'Attention fades when evening falls.', 'sen1': '1. The child forgets his fears after a warm hug.', 'sen2': '2. The baby stops crying when her mother sings.', 'sen3': '3. Attention fades when evening falls.', 'sen4': '4. The crowd grows quiet when the lights go out.', 'corr_ans_num': 3}, {'word': 'menu', 'cog_type': 'perfect', 'sent': 'Il menu resta aperto sopra il tavolo grande.', 'zipf': 4.18, 'sent_len': 9, 'tran': 'menu', 'tran_snl': 8, 'corr_ans': 'The menu stays open on the large table.', 'sen1': '1. The menu stays open on the large table.', 'sen2': &quot;2. The cook writes the day's meals on a board.&quot;, 'sen3': '3. A waiter brings fresh bread to each guest.', 'sen4': '4. The family picks what to eat for supper.', 'corr_ans_num': 1}, {'word': 'rametto', 'cog_type': 'non', 'sent': 'Un rametto cade vicino alla tana del riccio.', 'zipf': 2.82, 'sent_len': 8, 'tran': 'twig', 'tran_snl': 7, 'corr_ans': &quot;A twig falls near the hedgehog's den.&quot;, 'sen1': '1. A pine cone falls near the old stump.', 'sen2': &quot;2. A leaf drops beside the rabbit's hole.&quot;, 'sen3': &quot;3. A twig falls near the hedgehog's den.&quot;, 'sen4': '4. A feather drifts down by the creek.', 'corr_ans_num': 3}, {'word': 'burro', 'cog_type': 'fake', 'sent': 'Il burro fonde sopra il pane caldo.', 'zipf': 4.062, 'sent_len': 7, 'tran': 'butter', 'tran_snl': 7, 'corr_ans': 'The butter melts over the warm bread.', 'sen1': '1. The butter melts over the warm bread.', 'sen2': '2. The snow thaws near the sunny wall.', 'sen3': '3. The cook warms milk in a small pot.', 'sen4': '4. The ice turns to water in the spring sun.', 'corr_ans_num': 1}, {'word': 'bar', 'cog_type': 'perfect', 'sent': 'Il bar chiude quando cala la sera.', 'zipf': 4.469, 'sent_len': 7, 'tran': 'bar', 'tran_snl': 6, 'corr_ans': 'The bar closes when evening falls.', 'sen1': '1. The bar closes when evening falls.', 'sen2': '2. The cook serves soup at noon.', 'sen3': '3. A man buys bread before work.', 'sen4': '4. Two friends meet near the town square.', 'corr_ans_num': 1}, {'word': 'stanza', 'cog_type': 'fake', 'sent': 'La stanza rimane buia per tutta notte.', 'zipf': 4.534, 'sent_len': 7, 'tran': 'room', 'tran_snl': 6, 'corr_ans': 'The room stays dark all night.', 'sen1': '1. The house grows cold after the fire dies.', 'sen2': '2. The room stays dark all night.', 'sen3': '3. The child sleeps with a blanket over his head.', 'sen4': '4. The moon shines through the open window.', 'corr_ans_num': 2}, {'word': 'problema', 'cog_type': 'near', 'sent': 'Il problema svanì dopo molte ore di attesa.', 'zipf': 5.413, 'sent_len': 8, 'tran': 'problem', 'tran_snl': 8, 'corr_ans': 'The problem disappeared after many hours of waiting.', 'sen1': '1. The lost key turned up beneath the rug.', 'sen2': '2. The problem disappeared after many hours of waiting.', 'sen3': '3. The boy found his shoe behind the door.', 'sen4': '4. The storm passed before the sun came out.', 'corr_ans_num': 2}, {'word': 'rugiada', 'cog_type': 'non', 'sent': &quot;La rugiada bagna l'erba prima dell'alba.&quot;, 'zipf': 3.119, 'sent_len': 6, 'tran': 'dew', 'tran_snl': 7, 'corr_ans': 'The dew wets the grass before dawn.', 'sen1': '1. The mist beads on the leaves before sunrise.', 'sen2': '2. The frost covers the field on cold mornings.', 'sen3': '3. The dew wets the grass before dawn.', 'sen4': '4. The rain darkens the soil near the gate.', 'corr_ans_num': 3}]" valType="str" />
+      <Param name="conditionsFile" updates="None" val="conditions.xlsx" valType="file" />
+      <Param name="endPoints" updates="None" val="[0, 1]" valType="code" />
+      <Param name="isTrials" updates="None" val="True" valType="bool" />
+      <Param name="loopType" updates="None" val="random" valType="str" />
+      <Param name="nReps" updates="None" val="1" valType="code" />
+      <Param name="name" updates="None" val="trials" valType="code" />
+      <Param name="random seed" updates="None" val="" valType="code" />
+    </LoopInitiator>
+    <Routine name="standard_trial" />
+    <Routine name="standard_test" />
+    <LoopTerminator name="trials" />
+    <Routine name="thank_you" />
+    <Routine name="debrief_mes" />
+  </Flow>
+</PsychoPy2experiment>

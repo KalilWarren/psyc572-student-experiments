@@ -14,6 +14,9 @@ Each experiment's link is `https://<user>.github.io/<repo>/<folder>/`.
 | `study-03` | Emotional valence and concreteness in lexical decision |
 | `study-04` | Artificial grammar learning and gaming experience |
 | `study-05` | Emotional word categorisation with coloured words |
+| `study-06` | Italian cognates and confidence in understanding |
+| `study-07` | Word-naming Stroop with a changing background colour |
+| `study-08` | Neutral vs. stigmatising health language: scenario ratings and word sorting |
 
 ## Adding an experiment
 
@@ -148,12 +151,51 @@ The originals are kept untouched outside this repo. These copies differ as follo
   write JavaScript that crashes on start.
 - Text boxes resized as in study-03.
 
+**study-06** (Italian cognates)
+- The file arrived as `cognates.psyexp-2` and is renamed `cognates.psyexp`; the conditions
+  file is renamed `conditions.xlsx`.
+- The accuracy line on the thank-you screen used Python's `str()`, which does not exist in
+  a browser and would have crashed the experiment after the last trial. The line is now
+  built in the Code component, with a Python and a JavaScript side.
+- Text boxes enlarged to 1.2 x 0.9 with a letter height of 0.04, and single line breaks
+  kept (see "Things `build.py` cannot catch"). The four practice answers have an invisible
+  character before the number so the browser does not turn them into a list.
+- The student's DataPipe Code component is disabled.
+
+**study-07** (Stroop with background colour)
+- The main-trial keyboards in both blocks (`trialKey`, `backKey`) had `corrAns` as the
+  correct answer without the `$`, so every main trial was scored incorrect. They now use
+  `$corrAns`, as the practice keyboards already did.
+- The window colour was written `(r, g, b)` (black online). It is now `[r, g, b]`.
+- The practice background rectangle was 2 x 2 in `height` units and would not cover a
+  very wide screen. It now uses `norm` units like the one in the main block.
+- Single line breaks kept in the instruction text boxes, and "1. )" is now "1.)".
+- The student's DataPipe Code component is disabled.
+
+**study-08** (scenario ratings and word sorting)
+- The two Code components that pick one scenario per category (17 of 34) and 24 of the
+  40 words used pandas and absolute paths on the student's computer. They now read the
+  files from the folder and have a JavaScript side.
+- The six rating sliders had tick marks but no numbers, so nothing showed which end was
+  1 and which was 7. They now show 1 to 7, and sit slightly higher (y = -0.3) so the
+  numbers are not cut off at the bottom of the screen.
+- The debriefing screen had no keyboard and no duration, so the experiment never ended.
+  It now ends on the space bar and says so ("Press the space bar to finish.").
+- The student's DataPipe Code component is disabled.
+
 ## Things `build.py` cannot catch
 
 Check these by running the built experiment to the end once and reading the data file.
 
 - Text cut off in Textbox components (the browser clips text to the box; the desktop
   does not).
+- Line breaks lost in Textbox components. Online, a Textbox treats its text as Markdown:
+  a single line break becomes a space, `*word*` becomes italic, and lines starting
+  `1. ` become a list. End a line with two spaces to keep the break (invisible on the
+  desktop). Text components are not affected.
+- Python-only functions such as `str()` typed into a component field (`$"..." + str(x)`):
+  the export copies them unchanged and the experiment crashes when it reaches that screen.
+- Sliders without labels.
 - A screen with no way to leave it (no keyboard and no duration).
 - A routine or loop name ending in an underscore.
 - A colour written with round brackets, `$(r, g, b)`: use square brackets.
