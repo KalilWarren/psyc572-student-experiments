@@ -184,6 +184,9 @@ The originals are kept untouched outside this repo. These copies differ as follo
 - The six rating sliders had tick marks but no numbers, so nothing showed which end was
   1 and which was 7. They now show 1 to 7, and sit slightly higher (y = -0.3) so the
   numbers are not cut off at the bottom of the screen.
+- The instructions said "eight short scenarios"; each participant gets 17 (one per
+  category), so the text now says 17. The misspellings in the word list and elsewhere are
+  left as the student wrote them (instructor's decision).
 - The debriefing screen had no keyboard and no duration, so the experiment never ended.
   It now ends on the space bar and says so ("Press the space bar to finish.").
 - The student's DataPipe Code component is disabled.

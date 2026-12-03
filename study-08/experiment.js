@@ -240,7 +240,7 @@ async function experimentInit() {
   text_4 = new visual.TextStim({
     win: psychoJS.window,
     name: 'text_4',
-    text: 'In this part of the study, you will read eight short scenarios.\n\nAfter each scenario, you will answer three questions:\n1. How judgmental did the language feel?\n\n2. How willing would you be to seek resources if needed?\n\n3. How concerned would you be that others would judge you for seeking resources?\n\nUse the 1–7 scale shown on the screen. Please answer based on your first impression. There are no right or wrong answers.\n\nPress the space bar to begin a practice trial.',
+    text: 'In this part of the study, you will read 17 short scenarios.\n\nAfter each scenario, you will answer three questions:\n1. How judgmental did the language feel?\n\n2. How willing would you be to seek resources if needed?\n\n3. How concerned would you be that others would judge you for seeking resources?\n\nUse the 1–7 scale shown on the screen. Please answer based on your first impression. There are no right or wrong answers.\n\nPress the space bar to begin a practice trial.',
     font: 'Arial',
     units: undefined, 
     pos: [0, 0], draggable: false, height: 0.03,  wrapWidth: undefined, ori: 0.0,
