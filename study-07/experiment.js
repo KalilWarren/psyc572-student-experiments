@@ -588,7 +588,7 @@ async function experimentInit() {
   endText = new visual.TextBox({
     win: psychoJS.window,
     name: 'endText',
-    text: 'That is all, you have finished the experiment :) \n\nYour data will be saved on this computer and will be used for analysis in a Cognitive Psychology Lab at UofSC. The data will be held indefinitely with no identifiable information attached to your results. \n\nThis experiment will end automatically and your data will be saved. \n\nThank you for completing my experiment, I appreciate you <3!\n\nGoodbye! ',
+    text: 'That is all, you have finished the experiment :) \n\nYour data will be used for analysis in a Cognitive Psychology Lab at UofSC. The data will be held indefinitely with no identifiable information attached to your results. \n\nThis experiment will end automatically and your data will be saved. \n\nThank you for completing my experiment, I appreciate you <3!\n\nGoodbye! ',
     placeholder: 'Type here...',
     font: 'Arial',
     pos: [0, 0], 

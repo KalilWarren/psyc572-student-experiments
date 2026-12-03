@@ -161,7 +161,8 @@ The originals are kept untouched outside this repo. These copies differ as follo
   kept (see "Things `build.py` cannot catch"). The four practice answers have an invisible
   character before the number so the browser does not turn them into a list.
 - The consent screen gave a wrong email address for the instructor (`KWarren@...`). It is
-  now `knwarren@email.sc.edu`.
+  now `knwarren@email.sc.edu`. The student's phone number is removed from the same screen
+  (the repo is public); his email address stays.
 - The student's DataPipe Code component is disabled.
 
 **study-07** (Stroop with background colour)
@@ -172,6 +173,8 @@ The originals are kept untouched outside this repo. These copies differ as follo
 - The practice background rectangle was 2 x 2 in `height` units and would not cover a
   very wide screen. It now uses `norm` units like the one in the main block.
 - Single line breaks kept in the instruction text boxes, and "1. )" is now "1.)".
+- The end screen said the data "will be saved on this computer", which is not true online.
+  It now reads "Your data will be used for analysis in a Cognitive Psychology Lab at UofSC."
 - The student's DataPipe Code component is disabled.
 
 **study-08** (scenario ratings and word sorting)
